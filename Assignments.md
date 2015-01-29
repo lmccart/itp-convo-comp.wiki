@@ -5,7 +5,24 @@
 
 ####Conversation links
 
-* Name - [link name](http://)
+* Chang Liu - [link name](http://)
+* Craig Pickard - [link name](http://)
+* David Cihelna - [link name](http://)
+* Diana Freed - [link name](http://)
+* Jeff Ong - [link name](http://)
+* Melissa Kang - [link name](http://)
+* Joanna Wrzaszczyk - [link name](http://)
+* Karam Byun - [link name](http://)
+* Karthik Patanjali - [link name](http://)
+* Oryan Inbar - [link name](http://)
+* Ross Goodwin - [link name](http://)
+* Sam Lavigne - [link name](http://)
+* Seth Kranzler - [link name](http://)
+* Tigran Paravyan - [link name](http://)
+* Yu Ji - [link name](http://)
+* Manxue Wang - [link name](http://)
+* Songee Hahn - [link name](http://)
+* Seiya Kobayashi - [link name](http://)
 
 
 ##Project 1 (DUE 2/18)
