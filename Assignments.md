@@ -9,7 +9,7 @@
 * Craig Pickard - [link name](http://)
 * David Cihelna - [link name](http://)
 * Diana Freed - [link name](http://)
-* Jeff Ong - [link name](http://)
+* Jeff Ong - ["A Serious Man": 0:00 - 2:20](https://www.youtube.com/watch?v=mC8Vh76vy0w)
 * Melissa Kang - [link name](http://)
 * Joanna Wrzaszczyk - [link name](http://)
 * Karam Byun - [link name](http://)
