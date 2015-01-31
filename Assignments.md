@@ -17,7 +17,7 @@
 * Oryan Inbar - [link name](http://)
 * Ross Goodwin - [link name](http://)
 * Sam Lavigne - [link name](http://)
-* Seth Kranzler - [link name](http://)
+* Seth Kranzler - [bad lieutenant](http://youtu.be/0aMQUngLy1Y)
 * Tigran Paravyan - [link name](http://)
 * Yu Ji - [link name](http://)
 * Manxue Wang - [link name](http://)
