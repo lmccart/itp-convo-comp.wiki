@@ -21,7 +21,7 @@
 * Tigran Paravyan - [link name](http://)
 * Yu Ji - [link name](http://)
 * Manxue Wang - [link name](http://)
-* Songee Hahn - [link name](http://)
+* Songee Hahn - ["God Bless America"](https://www.youtube.com/watch?v=52EnTtGstKg)
 * Seiya Kobayashi - [link name](http://)
 
 
