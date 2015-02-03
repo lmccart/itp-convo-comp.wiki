@@ -20,7 +20,7 @@
 * Ross Goodwin - [The Broom of the System by David Foster Wallace](http://pastebin.com/VMWXCgdj)
 * Sam Lavigne - [link name](http://)
 * Seth Kranzler - [bad lieutenant](http://youtu.be/0aMQUngLy1Y)
-* Tigran Paravyan - ["The Fight Club" / Consuming Society / 04.40 - 06.54](https://vimeo.com/13841434) + [What the F*** is the Internet? / 00.00 - 01.10] (http://youtu.be/NI7As3rOogo)
+* Tigran Paravyan - ["The Fight Club" / 04.40 - 06.54 / Consuming Society](https://vimeo.com/13841434) +++ [What the F*** is the Internet? / 00.00 - 01.10] (http://youtu.be/NI7As3rOogo)
 * Yu Ji - [link name](http://)
 * Manxue Wang - [link name](http://)
 * Songee Hahn - ["God Bless America"](https://www.youtube.com/watch?v=52EnTtGstKg)
