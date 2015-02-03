@@ -25,6 +25,7 @@
 * Manxue Wang - [link name](http://)
 * Songee Hahn - ["God Bless America"](https://www.youtube.com/watch?v=52EnTtGstKg)
 * Seiya Kobayashi - [link name](http://)
+* Ava Huang - [Eternal Sunshine of the Spotless Mind - Ending](https://www.youtube.com/watch?v=wsZSZ_vcCvA)
 
 
 ##Project 1 (DUE 2/18)
