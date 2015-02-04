@@ -15,7 +15,7 @@
 * Melissa Kang - [Transparent - The Letting Go (0:00-2:36)](https://vimeo.com/118516885)
 * Joanna Wrzaszczyk - [Crave, A's monologue](http://www.iamjoanna.com/blog/?p=293)
 * Karam Byun - ["A Stab in the Back" - Olan Rogers](https://www.youtube.com/watch?v=YqOLaDABzc4) ([Cat Day](https://www.youtube.com/watch?v=-s6mxfJgWLc) | [Cat Trust](https://www.youtube.com/watch?v=1zRkYrNiEGw)) 
-* Karthik Patanjali - [link name](http://)
+* Karthik Patanjali - [Inglourious Basterds - The Pub scene](https://www.youtube.com/watch?v=7LFtoz9sERo)
 * Oryan Inbar - [Startrek] (http://3.bp.blogspot.com/-ogwtVdHQJg4/UB5s8WoZXKI/AAAAAAAACG0/hRqV9X4hnAo/s320/star-trek-nodding.gif) ALSO [Close Encounters of the Third Kind](https://www.youtube.com/watch?v=S4PYI6TzqYk)
 * Ross Goodwin - [The Broom of the System by David Foster Wallace](http://pastebin.com/VMWXCgdj)
 * Sam Lavigne - [link name](http://)
