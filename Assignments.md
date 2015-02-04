@@ -10,7 +10,7 @@
               *[Love Actually Mark, from2:06](https://www.youtube.com/watch?v=FzEpoCUQs9M)
 * Craig Pickard - ["Fuck you" - Edward Norton's monologue in 25th hour](https://vimeo.com/4604014)
 * David Cihelna - [Milkshake - There Will Be Blood](http://www.youtube.com/watch?v=hKoLsqnKRKw)
-* Diana Freed - [link name](http://)
+* Diana Freed - [Yada, Yada](https://www.youtube.com/watch?v=O6kRqnfsBEc)
 * Jeff Ong - ["A Serious Man - Clive" 0:00 - 2:20](https://www.youtube.com/watch?v=mC8Vh76vy0w)
 * Melissa Kang - [Transparent - The Letting Go (0:00-2:36)](https://vimeo.com/118516885)
 * Joanna Wrzaszczyk - [Crave, A's monologue](http://www.iamjoanna.com/blog/?p=293)
