@@ -19,7 +19,7 @@
 * Oryan Inbar - [Startrek] (http://3.bp.blogspot.com/-ogwtVdHQJg4/UB5s8WoZXKI/AAAAAAAACG0/hRqV9X4hnAo/s320/star-trek-nodding.gif) ALSO [Close Encounters of the Third Kind](https://www.youtube.com/watch?v=S4PYI6TzqYk)
 * Ross Goodwin - [The Broom of the System by David Foster Wallace](http://pastebin.com/VMWXCgdj)
 * Sam Lavigne - [United Red Army (The Young Man Was, Part 1)](https://vimeo.com/41197767)
-* Seth Kranzler - [bad lieutenant](http://youtu.be/0aMQUngLy1Y)
+* Seth Kranzler - [Dr Phil with no dialogue](http://youtu.be/4F0Mer4kDDY)
 * Tigran Paravyan - ["The Fight Club" / 04.40 - 06.54 / Consuming Society](https://vimeo.com/13841434) +++ [What the F*** is the Internet? / 00.00 - 01.10] (http://youtu.be/NI7As3rOogo)
 * Yu Ji - [Moonrise Kingdom “What kind of bird are you?”](https://www.youtube.com/watch?v=zCRKh6vCSMw)
 * Manxue Wang - ["Ten Minutes Older : 100 Flowers Hidden Deep"](https://www.youtube.com/watch?v=g3JDUtJi2hY)
