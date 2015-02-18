@@ -20,7 +20,7 @@
 * Ross Goodwin - [Internet Story](https://www.youtube.com/watch?v=g-SL4ejpP94) | [The Broom of the System by David Foster Wallace](http://pastebin.com/VMWXCgdj)
 * Sam Lavigne - [United Red Army (The Young Man Was, Part 1)](https://vimeo.com/41197767)
 * Seth Kranzler - [Dr Phil with no dialogue](http://youtu.be/4F0Mer4kDDY)
-* Tigran Paravyan - ["The Fight Club" / 04.40 - 06.54 / Consuming Society](https://vimeo.com/13841434) +++ [What the F*** is the Internet? / 00.00 - 01.10] (http://youtu.be/NI7As3rOogo)
+* Tigran Paravyan - ["Birdman" / Relevant] (https://www.youtube.com/watch?v=9bNgwFKGIT8) +++ ["The Fight Club" / 04.40 - 06.54 / Consuming Society](https://vimeo.com/13841434)
 * Yu Ji - [Moonrise Kingdom “What kind of bird are you?”](https://www.youtube.com/watch?v=zCRKh6vCSMw)
 * Manxue Wang - ["Ten Minutes Older : 100 Flowers Hidden Deep"](https://www.youtube.com/watch?v=g3JDUtJi2hY)
 * Songee Hahn - ["God Bless America"](https://www.youtube.com/watch?v=52EnTtGstKg)/ ["Marc Maron : The Social Media Generation"](https://www.youtube.com/watch?v=Ty2NMCC0BM4)  
