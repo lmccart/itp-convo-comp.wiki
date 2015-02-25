@@ -27,7 +27,9 @@
 * Seiya Kobayashi - [link name](http://)
 * Ava Huang - [Eternal Sunshine of the Spotless Mind - Ending](https://www.youtube.com/watch?v=wsZSZ_vcCvA)
 
-
 ##Project 1 (DUE 2/18)
 
 Create something that responds to the themes of this unit (language analysis, automation, generation). It can take any form you like, app, performance, video, website, visualization, sound, etc. Consider carefully the documentation. Be prepared to present to the class on 2/18.
+
+
+##Project 2 (DUE 3/25)
