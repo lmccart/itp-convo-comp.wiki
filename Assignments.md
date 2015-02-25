@@ -33,3 +33,13 @@ Create something that responds to the themes of this unit (language analysis, au
 
 
 ##Project 2 (DUE 3/25)
+
+Create something that responds to the themes of this unit (physical augmentation, analysis, virtual/physical, alternatives). It can take any form you like, app, performance, video, website, visualization, sound, etc. Consider carefully the documentation. Be prepared to present to the class on 3/25. Some ideas:
+
+* Create a device that acts as an adaptor, improving, filtering, or mediating conversation between you and another person.
+* Create a social prosthetic that allows you to express yourself differently in the world.
+* Create an object that serves as the centerpiece for a conversation.
+* Analyze some physical aspect of a conversation, provide realtime feedback.
+* Create some artifact or visualization based on the analysis of some physical aspect of conversation.
+* Create a new type of physically-based conversation.
+* Create a protective device for conversation.
