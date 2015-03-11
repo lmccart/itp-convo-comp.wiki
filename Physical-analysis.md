@@ -60,7 +60,7 @@
    * [ofxFaceShift](https://github.com/kylemcdonald/ofxFaceShift) for direct use in OF
    * [FaceShiftOSC tutorial](https://vimeo.com/46916078) from Kyle (note the tutorial uses an older version of FaceShift but concepts still apply).
    * [FaceShiftOSC download](https://github.com/kylemcdonald/ofxFaceShift/downloads)
-
+* [FaceSubstitution](https://github.com/arturoc/FaceSubstitution) - [demo](https://vimeo.com/29348533)
 
 ## Survey
   * [Pay Per Laugh](https://www.youtube.com/watch?v=V0FowbxEe3w)
