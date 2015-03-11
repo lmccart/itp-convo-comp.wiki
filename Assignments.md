@@ -35,6 +35,8 @@ Create something that responds to the themes of this unit (language analysis, au
 
 * Name - [link](http://)
 
+* Craig - [Self-conscious digital art](http://www.craigwentdigital.com/2015/02/conversation-and-computation-project-1/)
+
 ##Project 2 (DUE 4/1)
 
 Create something that responds to the themes of this unit (physical augmentation, analysis, virtual/physical, alternatives). It can take any form you like, app, performance, video, website, visualization, sound, etc. Consider carefully the documentation. Be prepared to present to the class on 3/25. Some ideas:
@@ -50,4 +52,4 @@ Create something that responds to the themes of this unit (physical augmentation
 
 ####Project 2 documentation
 
-* Craig - [Self-conscious digital art](http://www.craigwentdigital.com/2015/02/conversation-and-computation-project-1/)
+* Name - [link](http://)
