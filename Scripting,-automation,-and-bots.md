@@ -1,10 +1,12 @@
+## History
 * [Speaking Machine](http://en.wikipedia.org/wiki/Wolfgang_von_Kempelen's_Speaking_Machine), Wolfgang von Kempelen 1769 - [illustration](http://www2.ling.su.se/staff/hartmut/bilder/kempln24.gif), [video](https://www.youtube.com/watch?v=zYRVqrfY3tQ), creator of [The Turk](http://en.wikipedia.org/wiki/The_Turk)
 * [Speaking Machine recontruction](http://www2.ling.su.se/staff/hartmut/bilder/sfaber.gif), Sir Charles Wheatstone 1837
 * [Voder](http://en.wikipedia.org/wiki/Voder), Homer Dudley 1939 - [video](https://www.youtube.com/watch?v=0rAyrmm7vv0)
 * [Computing Machinery and Intelligence](http://www.loebner.net/Prizef/TuringArticle.html), A.M. Turing and [Chinese Room thought experiment](http://en.wikipedia.org/wiki/Chinese_room), John Searle
 * [ELIZA](http://en.wikipedia.org/wiki/ELIZA) - [clip](https://www.youtube.com/watch?v=CJWOOTMt4ko) (1964)
 * [Almost Human: The Surreal, Cyborg Future of Telemarketing](http://www.theatlantic.com/technology/archive/2013/12/almost-human-the-surreal-cyborg-future-of-telemarketing/282537/) - ["I am a real person!"](http://io9.com/freakishly-realistic-telemarketing-robots-are-denying-t-1481050295)
-* Bots
+
+## Bot theory
   * [About a Bot: Hoax, Fake, Performance Art](http://journal.media-culture.org.au/index.php/mcjournal/article/viewArticle/814), Tania Bucher 
   * [Closed Bots and Green Bots: Two Archetypes of Computational Media](https://gist.github.com/tullyhansen/7621632), Mark Sample
   * [Taxonomy of Twitter Bots](https://gist.github.com/tullyhansen/7621632) and [Twitter Bot family tree](http://www.samplereality.com/wp-content/uploads/2014/06/hansen-bot-taxonomy.png), Tully Hansen 
