@@ -31,6 +31,8 @@
 
 Create something that responds to the themes of this unit (language analysis, automation, generation). It can take any form you like, app, performance, video, website, visualization, sound, etc. Consider carefully the documentation. Be prepared to present to the class on 2/18.
 
+####Project 1 links
+
 * Name - [link](http://)
 
 ##Project 2 (DUE 4/1)
@@ -44,3 +46,8 @@ Create something that responds to the themes of this unit (physical augmentation
 * Create some artifact or visualization based on the analysis of some physical aspect of conversation.
 * Create a new type of physically-based conversation.
 * Create a protective device for conversation.
+
+
+####Project 2 links
+
+* Name - [link](http://)
