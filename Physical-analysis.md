@@ -1,0 +1,45 @@
+* Technical
+  * [Computer Vision for Artists and Designers](http://www.flong.com/texts/essays/essay_cvad/) by Golan Levin 
+  * [Face Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-2) for Appropriating New Technologies / Face as Interface workshop, Kyle McDonald
+  * [Eye Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-5) for Appropriating New Technologies, Kyle McDonald
+  * [Computer Vision in Interactive Art](https://docs.google.com/document/d/1Yky5TpKrxNDQzD7sXQ8gGpYFTsQhac1PrjYLQ3X_zJQ/edit?usp=sharing), Kyle McDonald
+  * [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/) by Richard Szeliski
+  * [OpenCV-Processing book](https://github.com/atduskgreg/opencv-processing-book/blob/master/book/toc.md) in progress by Greg Borenstein includes a great ontology of computer vision. He's also responsible for [Making Things See]
+(https://github.com/atduskgreg/Making-Things-See-Examples) which focuses on Kinect.
+* Tools
+  * Processing face detection with OpenCV (opencv-processing) - [documentation](https://github.com/atduskgreg/opencv-processing), [latest release](https://github.com/atduskgreg/opencv-processing/releases)
+    * Examples
+      * [detect face in image](https://github.com/shiffman/Faces/tree/master/OpenCV/SimpleFaceDetect)
+      * [detect face in live video](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect)
+      * [scale down resolution for performance](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect_scaled)
+      * [save face as JPG](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect_saveimages)
+      * [track faces over time](https://github.com/shiffman/Faces/tree/master/OpenCV/FaceDetectMemory)
+      * [save faces as images](https://github.com/shiffman/Faces/tree/master/OpenCV/SaveFaces)
+  * Processing face recognition with [Rekognition](http://rekognition.com/) - [sign up for API key](http://rekognition.com/register/)
+    * [Rekognition for Processing library](https://github.com/shiffman/RekognitionProcessing/releases/tag/0.1)
+    * [HTTProcessing](https://www.dropbox.com/s/fqzddqqfhzt7580/HTTProcessing.zip) (also required)
+    * Examples
+      * [detect a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceDetectExample)
+      * [train a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceTrainExample)
+      * [recognize a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceRecognizeExample)
+      * [look at raw JSON](https://github.com/shiffman/Faces/tree/master/FaceRekognition/RawJSONExample)
+      * [threaded request](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceRecognizeExampleThread)
+      * [putting it all together with live OpenCV](https://github.com/shiffman/Faces/tree/master/FaceRekognition/Greeter)  
+  * JS face detection with [jQuery.facedetection](https://github.com/jaysalvat/jquery.facedetection)
+    * p5 Examples
+      * [detect face in image](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/00_picture.html)
+      * [detect face in video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/01_video.html)
+      * [detect face in continuous video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/02_video_continuous.html)
+  * JS face detection with [JSFeat](http://inspirit.github.io/jsfeat/sample_haar_face.html)
+
+* Survey
+  * [Pay Per Laugh](https://www.youtube.com/watch?v=V0FowbxEe3w)
+  * [Mark and Emily](http://keithlafuente.com/Mark-Emily), Keith LaFuente
+  * [Eyewriter](http://www.eyewriter.org/)
+  * [Could a virtual therapist really help with your personal problems?](http://io9.com/could-a-virtual-therapist-really-help-with-your-persona-508887569)
+  * [Expression Dispatcher](http://www.di10.rca.ac.uk/gerardrallo/expressions-dispatcher.html), Gerard Rallo 
+  * [Cheese](http://www.christian-moeller.com/display.php?project_id=36), Christian Moeller
+  * [Mother](http://www.inmilee.net/untitled.html), Inmi Lee, Kyle McDonald
+  * [Standards and Double Standards](https://vimeo.com/33931469), Rafael Lozano-Hemmer
+  * [Face Cages](http://www.zachblas.info/), Zach Blas
+  * [Sharing Faces](), Kyle McDonald
