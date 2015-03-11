@@ -17,7 +17,8 @@
   * [Wordnet](http://wordnet.princeton.edu/wordnet/) - large lexical database of English - [WNdb npm module](https://github.com/moos/WNdb), [natural node module](https://github.com/NaturalNode/natural)
   * [Project Gutenberg](http://www.gutenberg.org/wiki/Main_Page) - free ebooks 
   * [List of various corpus resources](http://courses.washington.edu/englhtml/engl560/corplingresources.htm)
-* Tools 
+
+## Tools 
   * [IFTTT](https://ifttt.com/) 
   * [text message via email](http://20somethingfinance.com/how-to-send-text-messages-sms-via-email-for-free/)
   * [Postcard API](https://lob.com/blog/how-to-send-postcards-as-effortlessly-as-email)
