@@ -1,3 +1,6 @@
+
+* Erving Goffman, Harold Garfinkel
+* Scripts, cues, prompts, improv
 * http://www.npr.org/programs/invisibilia/378577902/how-to-become-batman?showDate=2015-01-23
 * Survey
   * [Somebody App](http://somebodyapp.com/), Miranda July
