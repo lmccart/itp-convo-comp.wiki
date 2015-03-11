@@ -36,7 +36,7 @@ Create something that responds to the themes of this unit (language analysis, au
 * Name - [link](http://)
 
 
-* Oryan + Cici - [Emo-Chat](http://www.oryan1.com/emo-chat/)
+* Cici & Oryan - [Emo-Chat](http://www.oryan1.com/emo-chat/)
 * Craig - [Self-conscious digital art](http://www.craigwentdigital.com/2015/02/conversation-and-computation-project-1/)
 * Sam [Top 66 Must-Do Tips For HUMINT Collectors](http://www.buzzfeed.com/saaaam/top-68-must-do-tips-for-human-intelligence-humint-1c127)
 
