@@ -11,7 +11,8 @@
   * [Bots Should Punch Up](http://www.crummy.com/2013/11/27/0)
   * [Bot Summit 2014](http://tinysubversions.com/botsummit/2014/)
   * [After Twitter bot makes death threat, its owner gets questioned by police](http://fusion.net/story/47353/twitter-bot-death-threat/)
-* Corpus resources
+
+## Corpus resources
   * [Corpus of Contemporary American English](http://corpus.byu.edu/coca/)
   * [Corpora](https://github.com/dariusk/corpora), Darius Kazemi -  collection of small corpuses of interesting data for the creation of bots and similar stuff
   * [Wordnet](http://wordnet.princeton.edu/wordnet/) - large lexical database of English - [WNdb npm module](https://github.com/moos/WNdb), [natural node module](https://github.com/NaturalNode/natural)
