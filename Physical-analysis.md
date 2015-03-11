@@ -71,8 +71,9 @@
   * [Cheese](http://www.christian-moeller.com/display.php?project_id=36), Christian Moeller
   * [Mother](http://www.inmilee.net/untitled.html), Inmi Lee, Kyle McDonald
   * [Standards and Double Standards](https://vimeo.com/33931469), Rafael Lozano-Hemmer
-  * [Face Cages](http://www.zachblas.info/), Zach Blas
-  * [Sharing Faces](), Kyle McDonald
-
+  * [Facial Weaponization Suite](www.zachblas.info/projects/facial-weaponization-suite/), Zach Blas
+  * [Face Cages](www.zachblas.info/projects/face-cages/), Zach Blas
+  * [Sharing Faces](http://www.creativeapplications.net/openframeworks/sharing-faces-seeing-yourself-reflected-in-the-image-of-others/), Kyle McDonald
+  * [It's You](http://www.gravitytrap.com/artwork/its-you), Karolina Sobecka
 
 ** Thanks Kyle McDonald and Dan Shiffman!
