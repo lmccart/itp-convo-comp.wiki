@@ -31,6 +31,7 @@
       * [look at raw JSON](https://github.com/shiffman/Faces/tree/master/FaceRekognition/RawJSONExample)
       * [threaded request](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceRecognizeExampleThread)
       * [putting it all together with live OpenCV](https://github.com/shiffman/Faces/tree/master/FaceRekognition/Greeter)  
+  * [FaceTracker via OSC](https://github.com/shiffman/Face-It/blob/master/README.md#230-pm---face-tracking)
 
 #### JavaScript
 * Face detection with [jQuery.facedetection](https://github.com/jaysalvat/jquery.facedetection)
@@ -52,25 +53,13 @@
 
 * [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker) for direct use in OF.
   * [FaceOSC Downloads](https://github.com/kylemcdonald/ofxFaceTracker/downloads) for use with Processing and other applications
-  * [FaceOSC + Syphon to get image into Processing](https://github.com/downloads/kylemcdonald/ofxFaceTracker/FaceOSC-osx+Syphon.zip)
+  * [FaceOSC + Syphon](https://github.com/downloads/kylemcdonald/ofxFaceTracker/FaceOSC-osx+Syphon.zip)
   * [Blink detection OSC](https://github.com/downloads/kylemcdonald/ofxFaceTracker/BlinkExample-osx.zip)
-      * OSC
-         * [oscp5](http://www.sojamo.de/libraries/oscP5/) (install through Processing library manager)
-         * [Osculator](http://www.osculator.net/) for help with debugging OSC
-    * Examples
-      * [Simple Tracker Data Demo](https://github.com/shiffman/Faces/tree/master/FaceOSC/FaceOSCDemo)
-      * [All Points](https://github.com/shiffman/Faces/tree/master/FaceOSC/FaceOSCAllPoints)
-      * [Triangle Mesh](https://github.com/shiffman/Faces/tree/master/FaceOSC/FaceOSCTriangleMesh)
-      * [Puppet Face](https://github.com/shiffman/Face-It/tree/master/FaceOSC/FaceOSCPuppet), Requires: [FaceOSC-Img](https://www.dropbox.com/s/fzjznyiksvd6z0v/FaceOSC-img.zip)
-      * [Blink Particles](https://github.com/shiffman/Faces/tree/master/FaceOSC/BlinkParticles) - requies: [BlinkExample](https://github.com/kylemcdonald/ofxFaceTracker/downloads)
-      * [More Processing Examples](https://github.com/kylemcdonald/FaceOSC-Templates/tree/master/processing)
-      * [All OF Examples](https://github.com/kylemcdonald/ofxFaceTracker)
 * [FaceShift](http://faceshift.com/)
-   * [download free trial](http://www.faceshift.com/get-trial/) - 30 days only, noncommercial license avaialble for $150 and there will be a faceshift laptop in ER for checkout with academic license.
+   * [download free trial](http://www.faceshift.com/get-trial/) - 30 days only, noncommercial license avaialble for $150 and there may be a faceshift laptop in ER for checkout with academic license.
    * [ofxFaceShift](https://github.com/kylemcdonald/ofxFaceShift) for direct use in OF
    * [FaceShiftOSC tutorial](https://vimeo.com/46916078) from Kyle (note the tutorial uses an older version of FaceShift but concepts still apply).
    * [FaceShiftOSC download](https://github.com/kylemcdonald/ofxFaceShift/downloads)
-   * [Simple OSC Processing Example](https://github.com/shiffman/Faces/tree/master/FaceShift)
 
 
 ## Survey
