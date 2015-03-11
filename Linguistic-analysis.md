@@ -1,4 +1,4 @@
-* Tools
+## Tools
   * [Local server tutorial](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Local-Server-Tutorial)
   * [Language analysis code examples](https://github.com/lmccart/itp-convo-comp/tree/master/Language_Analysis) 
   * [Using APIs code examples](https://github.com/lmccart/itp-convo-comp/tree/master/Using_APIs)
@@ -9,14 +9,16 @@
   * [RiTa](http://rednoise.org/rita/) - natural language and generative literature toolkit
   * [Chrome speech to text API](http://shapeshed.com/html5-speech-recognition-api/) - [demo](http://www.google.com/intl/en/chrome/demos/speech.html)  
   * [Everything-but-the-Chat](https://github.com/lmccart/everything-but-the-chat) combines LIWC + WebRTC + websockets + facetracking
-* References
+
+## References
   * [JS Text Analysis tutorial](http://shiffman.net/teaching/a2z/analysis/), Dan Shiffman - text concordance, TF-IDF, Bayesian filtering
   * [Regex tutorial](http://shiffman.net/teaching/a2z/regex/), Dan Shiffman 
   * [The Secret Life of Pronouns](http://secretlifeofpronouns.com/) 
   * [Metaphors We Live By](http://www.amazon.com/Metaphors-We-Live-George-Lakoff/dp/0226468011), George Lakoff - [clip](https://www.youtube.com/watch?v=vm0R1du1GqA&list=PL7W7QjZ8OBa9Oa5nFHKiGUSJY52rdmoj3&index=2)
   * Noam Chomsky - [clip](https://www.youtube.com/watch?v=PBnahmmz1X4)
   * [Conversation analysis](http://en.wikipedia.org/wiki/Conversation_analysis), [tutorial](http://homepages.lboro.ac.uk/~ssca1/intro1.htm)
-* Survey
+
+## Survey
   * [ReConstitution 2008](http://sosolimited.com/work/reconstitution-2008/), Sosolimited
   * [Prime Numerics](https://vimeo.com/11755205), Sosolimited 
   * [Moveable Type](http://o-c-r.org/portfolio/moveable-type/), The Office for Creative Research
