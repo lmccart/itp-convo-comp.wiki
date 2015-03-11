@@ -72,13 +72,17 @@
   * [Face to Face](http://petapixel.com/2011/06/13/photographer-uses-mouth-as-a-camera/), Ann Hamilton
   * [Expression Dispatcher](http://www.di10.rca.ac.uk/gerardrallo/expressions-dispatcher.html), Gerard Rallo 
   * [Electric face stimulus](https://www.youtube.com/watch?v=pLAma-lrJRM), [expression transfer](https://www.youtube.com/watch?v=VtRVvBSbonk), Daito Manabe
+  * [Squeeze Chair](http://wendyjacob.net/?page_id=123), Wendy Jacob
   * [Cheese](http://www.christian-moeller.com/display.php?project_id=36), Christian Moeller
+  * [Happiness Hat](http://lauren-mccarthy.com/happinesshat/)
   * [The Augmented Hand Series](http://www.creativeapplications.net/openframeworks/the-augmented-hand-series/), Golan Levin, Chris Sugrue, Kyle McDonald
   * [Mother](http://www.inmilee.net/untitled.html), Inmi Lee and Kyle McDonald
   * [Standards and Double Standards](https://vimeo.com/33931469), Rafael Lozano-Hemmer
   * [Facial Weaponization Suite](www.zachblas.info/projects/facial-weaponization-suite/), Zach Blas
   * [Face Cages](www.zachblas.info/projects/face-cages/), Zach Blas
+  * [CV Dazzle](http://cvdazzle.com), Adam Harvey
   * [Sharing Faces](http://www.creativeapplications.net/openframeworks/sharing-faces-seeing-yourself-reflected-in-the-image-of-others/), Kyle McDonald
   * [It's You](http://www.gravitytrap.com/artwork/its-you), Karolina Sobecka
+  * [In Search of Personalized Time](http://i-s-o-p-t.com/), Taeyoon Choi and E. Roon Kang
 
 ** Thanks Kyle McDonald and Dan Shiffman!
