@@ -40,7 +40,7 @@
     * [detect face in continuous video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/02_video_continuous.html)
 * Face detection with [JSFeat](http://inspirit.github.io/jsfeat/sample_haar_face.html)
 * Head tracking with [headtrackr.js](https://github.com/auduno/headtrackr) - [demo](http://auduno.github.io/headtrackr/examples/facetracking.html)
-* Face tracking with [clmtracker.js](https://github.com/auduno/clmtrackr)
+* Face tracking with [clmtrackr.js](https://github.com/auduno/clmtrackr)
   * p5 examples
     * [face tracking points](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/03_clmtrackr-p5/00_face-tracking-capture.html)
     * [mouth tracking with sound](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/03_clmtrackr-p5/01_face-tracking-audio.html)
