@@ -1,4 +1,4 @@
-* Technical
+## Technical
   * [Computer Vision for Artists and Designers](http://www.flong.com/texts/essays/essay_cvad/) by Golan Levin 
   * [Face Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-2) for Appropriating New Technologies / Face as Interface workshop, Kyle McDonald
   * [Eye Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-5) for Appropriating New Technologies, Kyle McDonald
@@ -6,7 +6,8 @@
   * [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/) by Richard Szeliski
   * [OpenCV-Processing book](https://github.com/atduskgreg/opencv-processing-book/blob/master/book/toc.md) in progress by Greg Borenstein includes a great ontology of computer vision. He's also responsible for [Making Things See]
 (https://github.com/atduskgreg/Making-Things-See-Examples) which focuses on Kinect.
-* Tools
+
+## Tools
   * Processing face detection with OpenCV (opencv-processing) - [documentation](https://github.com/atduskgreg/opencv-processing), [latest release](https://github.com/atduskgreg/opencv-processing/releases)
     * Examples
       * [detect face in image](https://github.com/shiffman/Faces/tree/master/OpenCV/SimpleFaceDetect)
@@ -32,7 +33,7 @@
       * [detect face in continuous video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/02_video_continuous.html)
   * JS face detection with [JSFeat](http://inspirit.github.io/jsfeat/sample_haar_face.html)
 
-* Survey
+## Survey
   * [Pay Per Laugh](https://www.youtube.com/watch?v=V0FowbxEe3w)
   * [Mark and Emily](http://keithlafuente.com/Mark-Emily), Keith LaFuente
   * [Eyewriter](http://www.eyewriter.org/)
