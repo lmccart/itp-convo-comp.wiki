@@ -73,3 +73,6 @@
   * [Standards and Double Standards](https://vimeo.com/33931469), Rafael Lozano-Hemmer
   * [Face Cages](http://www.zachblas.info/), Zach Blas
   * [Sharing Faces](), Kyle McDonald
+
+
+** Thanks Kyle McDonald and Dan Shiffman!
