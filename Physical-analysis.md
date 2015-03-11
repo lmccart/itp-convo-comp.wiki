@@ -9,28 +9,31 @@
 
 ## Tools
 #### Processing face detection with OpenCV (opencv-processing) - [documentation](https://github.com/atduskgreg/opencv-processing), [latest release](https://github.com/atduskgreg/opencv-processing/releases)
-    * Examples
-      * [detect face in image](https://github.com/shiffman/Faces/tree/master/OpenCV/SimpleFaceDetect)
-      * [detect face in live video](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect)
-      * [scale down resolution for performance](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect_scaled)
-      * [save face as JPG](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect_saveimages)
-      * [track faces over time](https://github.com/shiffman/Faces/tree/master/OpenCV/FaceDetectMemory)
-      * [save faces as images](https://github.com/shiffman/Faces/tree/master/OpenCV/SaveFaces)
+* Examples
+  * [detect face in image](https://github.com/shiffman/Faces/tree/master/OpenCV/SimpleFaceDetect)
+  * [detect face in live video](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect)
+  * [scale down resolution for performance](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect_scaled)
+  * [save face as JPG](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect_saveimages)
+  * [track faces over time](https://github.com/shiffman/Faces/tree/master/OpenCV/FaceDetectMemory)
+  * [save faces as images](https://github.com/shiffman/Faces/tree/master/OpenCV/SaveFaces)
+
 #### Processing face recognition with [Rekognition](http://rekognition.com/) - [sign up for API key](http://rekognition.com/register/)
-    * [Rekognition for Processing library](https://github.com/shiffman/RekognitionProcessing/releases/tag/0.1)
-    * [HTTProcessing](https://www.dropbox.com/s/fqzddqqfhzt7580/HTTProcessing.zip) (also required)
-    * Examples
-      * [detect a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceDetectExample)
-      * [train a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceTrainExample)
-      * [recognize a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceRecognizeExample)
-      * [look at raw JSON](https://github.com/shiffman/Faces/tree/master/FaceRekognition/RawJSONExample)
-      * [threaded request](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceRecognizeExampleThread)
-      * [putting it all together with live OpenCV](https://github.com/shiffman/Faces/tree/master/FaceRekognition/Greeter)  
+  * [Rekognition for Processing library](https://github.com/shiffman/RekognitionProcessing/releases/tag/0.1)
+  * [HTTProcessing](https://www.dropbox.com/s/fqzddqqfhzt7580/HTTProcessing.zip) (also required)
+  * Examples
+    * [detect a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceDetectExample)
+    * [train a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceTrainExample)
+    * [recognize a face](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceRecognizeExample)
+    * [look at raw JSON](https://github.com/shiffman/Faces/tree/master/FaceRekognition/RawJSONExample)
+    * [threaded request](https://github.com/shiffman/Faces/tree/master/FaceRekognition/FaceRecognizeExampleThread)
+    * [putting it all together with live OpenCV](https://github.com/shiffman/Faces/tree/master/FaceRekognition/Greeter)  
+
 #### JS face detection with [jQuery.facedetection](https://github.com/jaysalvat/jquery.facedetection)
-    * p5 Examples
-      * [detect face in image](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/00_picture.html)
-      * [detect face in video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/01_video.html)
-      * [detect face in continuous video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/02_video_continuous.html)
+* p5 Examples
+  * [detect face in image](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/00_picture.html)
+  * [detect face in video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/01_video.html)
+  * [detect face in continuous video](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/jquery.facedetection-p5/02_video_continuous.html)
+
 #### JS face detection with [JSFeat](http://inspirit.github.io/jsfeat/sample_haar_face.html)
 
 ## Survey
