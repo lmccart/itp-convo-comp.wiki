@@ -45,7 +45,7 @@
     * [face tracking points](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/03_clmtrackr-p5/00_face-tracking-capture.html)
     * [mouth tracking with sound](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/03_clmtrackr-p5/01_face-tracking-audio.html)
     * [mouth/eye tracking with tts](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/03_clmtrackr-p5/02_face-tracking-speech.html)
-    * [expression detection](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/03_clmtrackr-p5/03_emotion.html)
+    * [emotion detection](https://github.com/lmccart/itp-convo-comp/blob/master/Computer_Vision/03_clmtrackr-p5/03_emotion.html)
 * Eye tracking with [camgaze.js](http://aw204.host.cs.st-andrews.ac.uk/camgaze.js/)
 
 ## Survey
