@@ -6,6 +6,7 @@
   * [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/) by Richard Szeliski
   * [OpenCV-Processing book](https://github.com/atduskgreg/opencv-processing-book/blob/master/book/toc.md) in progress by Greg Borenstein includes a great ontology of computer vision. He's also responsible for [Making Things See]
 (https://github.com/atduskgreg/Making-Things-See-Examples) which focuses on Kinect.
+
 ## Tools
 
 #### Processing
