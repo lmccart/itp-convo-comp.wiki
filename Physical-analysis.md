@@ -67,9 +67,14 @@
   * [Mark and Emily](http://keithlafuente.com/Mark-Emily), Keith LaFuente
   * [Eyewriter](http://www.eyewriter.org/)
   * [Could a virtual therapist really help with your personal problems?](http://io9.com/could-a-virtual-therapist-really-help-with-your-persona-508887569)
+  * [Auto-Smiley](http://fffff.at/auto-smiley/), Theo Watson
+  * [Sound Affects Performance](https://vimeo.com/33884207), Jack Kalish
+  * [Face to Face](http://petapixel.com/2011/06/13/photographer-uses-mouth-as-a-camera/), Ann Hamilton
   * [Expression Dispatcher](http://www.di10.rca.ac.uk/gerardrallo/expressions-dispatcher.html), Gerard Rallo 
+  * [Electric face stimulus](https://www.youtube.com/watch?v=pLAma-lrJRM), [expression transfer](https://www.youtube.com/watch?v=VtRVvBSbonk), Daito Manabe
   * [Cheese](http://www.christian-moeller.com/display.php?project_id=36), Christian Moeller
-  * [Mother](http://www.inmilee.net/untitled.html), Inmi Lee, Kyle McDonald
+  * [The Augmented Hand Series](http://www.creativeapplications.net/openframeworks/the-augmented-hand-series/), Golan Levin, Chris Sugrue, Kyle McDonald
+  * [Mother](http://www.inmilee.net/untitled.html), Inmi Lee and Kyle McDonald
   * [Standards and Double Standards](https://vimeo.com/33931469), Rafael Lozano-Hemmer
   * [Facial Weaponization Suite](www.zachblas.info/projects/facial-weaponization-suite/), Zach Blas
   * [Face Cages](www.zachblas.info/projects/face-cages/), Zach Blas
