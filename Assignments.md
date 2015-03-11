@@ -50,4 +50,4 @@ Create something that responds to the themes of this unit (physical augmentation
 
 ####Project 2 documentation
 
-* Name - [link](http://)
+* Craig - [Self-conscious digital art](http://www.craigwentdigital.com/2015/02/conversation-and-computation-project-1/)
