@@ -10,7 +10,9 @@
 ## Tools
 
 #### Processing
-  * Processing face detection with OpenCV (opencv-processing) - [documentation](https://github.com/atduskgreg/opencv-processing), [latest release](https://github.com/atduskgreg/opencv-processing/releases)
+  * Processing face detection with OpenCV (opencv-processing)
+    * [documentation](https://github.com/atduskgreg/opencv-processing)
+    * [latest release](https://github.com/atduskgreg/opencv-processing/releases)
     * Examples
       * [detect face in image](https://github.com/shiffman/Faces/tree/master/OpenCV/SimpleFaceDetect)
       * [detect face in live video](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect)
@@ -18,7 +20,8 @@
       * [save face as JPG](https://github.com/shiffman/Faces/tree/master/OpenCV/LiveFaceDetect_saveimages)
       * [track faces over time](https://github.com/shiffman/Faces/tree/master/OpenCV/FaceDetectMemory)
       * [save faces as images](https://github.com/shiffman/Faces/tree/master/OpenCV/SaveFaces)
-  * Processing face recognition with [Rekognition](http://rekognition.com/) - [sign up for API key](http://rekognition.com/register/)
+  * Processing face recognition with [Rekognition](http://rekognition.com/)
+    * [sign up for API key](http://rekognition.com/register/)
     * [Rekognition for Processing library](https://github.com/shiffman/RekognitionProcessing/releases/tag/0.1)
     * [HTTProcessing](https://www.dropbox.com/s/fqzddqqfhzt7580/HTTProcessing.zip) (also required)
     * Examples
