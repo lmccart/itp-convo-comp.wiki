@@ -38,6 +38,7 @@ Create something that responds to the themes of this unit (language analysis, au
 * Sam [Top 66 Must-Do Tips For HUMINT Collectors](http://www.buzzfeed.com/saaaam/top-68-must-do-tips-for-human-intelligence-humint-1c127)
 * Ross [Dr. Gonzo (Hunter S. Thompson Therapist Bot)](http://www.thehypertext.com/2015/02/19/dr-gonzo/)
 * Jeff [jffng_bot](https://www.twitter.com/jffng_bot)
+* Ava [The Wave of Speech](http://www.imavahuang.com/?p=772)
 
 ##Project 2 (DUE 4/1)
 
