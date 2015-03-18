@@ -39,6 +39,7 @@ Create something that responds to the themes of this unit (language analysis, au
 * Ross [Dr. Gonzo (Hunter S. Thompson Therapist Bot)](http://www.thehypertext.com/2015/02/19/dr-gonzo/)
 * Jeff [jffng_bot](https://www.twitter.com/jffng_bot)
 * Ava [The Wave of Speech](http://www.imavahuang.com/?p=772)
+* Seth [Converself](https://github.com/polyrhythmatic/converself)
 
 ##Project 2 (DUE 4/1)
 
