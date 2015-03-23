@@ -34,9 +34,8 @@
 ### [lob.com](http://lob.com)
 1. [Sign up](https://dashboard.lob.com/#/register) for an account.
 2. Flip switch to live and add credit card (see [pricing](https://lob.com/services/postcards/pricing)).
-3. [Add a return address](https://dashboard.lob.com/#/addresses/create).
-4. Send a postcard [via interface](https://dashboard.lob.com/#/postcards/create) or [using the API](https://github.com/lmccart/itp-convo-comp/tree/master/Mail_API).
-5. See [full documentation](https://lob.com/docs/node), [github](https://github.com/lob/lob-node).
+3. Send a postcard [via interface](https://dashboard.lob.com/#/postcards/create) or [using the API](https://github.com/lmccart/itp-convo-comp/tree/master/Mail_API).
+4. See [full documentation](https://lob.com/docs/node), [github](https://github.com/lob/lob-node).
 
 
 ### [trypaper.com](http://trypaper.com)
