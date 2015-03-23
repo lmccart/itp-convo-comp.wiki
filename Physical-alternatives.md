@@ -29,7 +29,7 @@
 
 
 
-## Automated Mail Art
+## Automated mail art
 
 ### [lob.com](http://lob.com)
 1. [Sign up](https://dashboard.lob.com/#/register) for an account.
