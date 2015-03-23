@@ -7,6 +7,20 @@
   * [No Fun](http://0100101110101101.org/no-fun/), Eva and Franco Mattes
 
 
+* Survey
+  * [Speaking Exchange](http://ablersite.org/2014/06/05/speaking-exchange/)
+* Sign language
+  * [Pushing Science’s Limits in Sign Language Lexicon](http://www.nytimes.com/2012/12/04/science/sign-language-researchers-broaden-science-lexicon.html?pagewanted=1&_r=2&hp&adxnnlx=1355343233-SxIlOSHbDOJCM8VPk75NTg&), NYT 
+  * [Signed Languages Can Do So Many Things Spoken Languages Can't](http://www.theguardian.com/commentisfree/2014/oct/20/signed-languages-can-do-so-many-things-spoken-languages-cant?CMP=twt_gu), The Guardian
+* Braille 
+* [The Conservatism of Emoji](http://thenewinquiry.com/essays/the-conservatism-of-emoji/), Kate Crawford and Luke Stark
+* Physical correspondence, [mail art](http://en.wikipedia.org/wiki/Mail_art)
+  * [MoMA Mail Art exhibit](http://www.moma.org  /interactives/exhibitions/2014/analognetwork/) 
+  * [On Kawara](http://en.wikipedia.org/wiki/On_Kawara)
+
+
+
+
 ## Automated Mail Art
 
 ### [lob.com](http://lob.com)
