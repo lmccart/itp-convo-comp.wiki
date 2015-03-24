@@ -1,20 +1,26 @@
 ## Physical x virtual
 
 * Google Hangout apps
-* Browser extensions
 * Skype, Twilio, webRTC
 * Survey
   * [The Radio as an Apparatus of Communication](http://alltheartever.tumblr.com/post/108065923059/der-lindberghflug-the-lindbergh-flight-by), Bertolt Brecht 1929
   * [A Hole in Space](http://alltheartever.tumblr.com/post/103284895404/a-hole-in-space-kit-galloway-and-sherrie), Kit Galloway and Sherrie Rabinowitz 1980 - [more](http://www.medienkunstnetz.de/works/hole-in-space/)
+  * [Good Morning Mr Orwell](http://asiasociety.org/blog/asia/good-morning-mr-orwell-look-back-nam-june-paik-video-greeted-1984) - [video](https://www.youtube.com/watch?v=JJLEpe9-Y4U), [Laurie Anderson exerpt](https://www.youtube.com/watch?v=TNo_Rn0kM48)
   * [No Fun](http://0100101110101101.org/no-fun/), Eva and Franco Mattes
   * [Delayed](http://ablersite.org/2012/10/17/matthias-gommels-delayed/), Matthias Gommels
   * [How are We Going to Talk After This?](http://www.chris-reilly.org/art/how-are-we-going-to-talk-after-this/), Chris Reilly
-  * [Good Morning Mr Orwell](http://asiasociety.org/blog/asia/good-morning-mr-orwell-look-back-nam-june-paik-video-greeted-1984) - [video](https://www.youtube.com/watch?v=JJLEpe9-Y4U), [Laurie Anderson exerpt](https://www.youtube.com/watch?v=TNo_Rn0kM48)
+  * [QR Codes for Digital Nomads](http://www.flong.com/projects/qr-codes-for-digital-nomads/), Golan Levin
+  * [Infoviz Graffiti Stencil](http://fffff.at/infoviz-graffiti-stencil/), Golan Levin
+  * [Telepresence Robots](https://www.youtube.com/watch?v=mZ22wi-nyfg)
     
 ## Alternatives
 
 * Survey
   * [Speaking Exchange](http://ablersite.org/2014/06/05/speaking-exchange/)
+  * [Floor](http://wendyjacob.net/?page_id=133), Wendy Jacob
+  * [TSA Communication](http://ni9e.com/tsa-communication.php), Evan Roth
+  * [Graffiti Research Lab](http://www.graffitiresearchlab.com/)
+  * [Steve Lambert](http://visitsteve.com/)
 * Sign language
   * [Pushing Science’s Limits in Sign Language Lexicon](http://www.nytimes.com/2012/12/04/science/sign-language-researchers-broaden-science-lexicon.html?pagewanted=1&_r=2&hp&adxnnlx=1355343233-SxIlOSHbDOJCM8VPk75NTg&), NYT 
   * [Signed Languages Can Do So Many Things Spoken Languages Can't](http://www.theguardian.com/commentisfree/2014/oct/20/signed-languages-can-do-so-many-things-spoken-languages-cant?CMP=twt_gu), The Guardian
