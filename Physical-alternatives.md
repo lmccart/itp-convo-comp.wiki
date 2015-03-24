@@ -8,10 +8,11 @@
   * [Good Morning Mr Orwell](http://asiasociety.org/blog/asia/good-morning-mr-orwell-look-back-nam-june-paik-video-greeted-1984) - [video](https://www.youtube.com/watch?v=JJLEpe9-Y4U), [Laurie Anderson exerpt](https://www.youtube.com/watch?v=TNo_Rn0kM48)
   * [No Fun](http://0100101110101101.org/no-fun/), Eva and Franco Mattes
   * [Delayed](http://ablersite.org/2012/10/17/matthias-gommels-delayed/), Matthias Gommels
-  * [Machine to be Another](http://www.themachinetobeanother.org/)
+  * [Machine to Be Another](http://www.themachinetobeanother.org/), BeAnotherLab
   * [How are We Going to Talk After This?](http://www.chris-reilly.org/art/how-are-we-going-to-talk-after-this/), Chris Reilly
   * [QR Codes for Digital Nomads](http://www.flong.com/projects/qr-codes-for-digital-nomads/), Golan Levin
   * [Infoviz Graffiti Stencil](http://fffff.at/infoviz-graffiti-stencil/), Golan Levin
+  * [CRAF](http://www.interactivearchitecture.org/lab-projects/craf)
   * [Telepresence Robots](https://www.youtube.com/watch?v=mZ22wi-nyfg)
     
 ## Alternatives
