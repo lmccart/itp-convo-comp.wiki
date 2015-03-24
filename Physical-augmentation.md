@@ -20,6 +20,7 @@
     * [Affective Computing Group](http://affect.media.mit.edu), MIT Media Lab  
     * [The Objectuals](http://www.lilyandlamb.com/blog/hyungkoo-lee-the-objectuals), Hyungkoo Lee
     * [Face Corsets](http://paddyhartley.com/face-corsets-phase-1/)
+    * [Three Chattering Men](https://www.youtube.com/watch?v=Ye43QWXD0_Q), Jonathan Borofsky
   * Connections
     * [Social Sewing](http://mikevanis.com/social-sewing), Mike Vanis
     * [Linguaphone of Tremulous Communion](http://www.chris-reilly.org/art/linguaphone-of-tremulous-communion/), Chris Reilly
