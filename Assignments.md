@@ -40,6 +40,7 @@ Create something that responds to the themes of this unit (language analysis, au
 * Jeff [jffng_bot](https://www.twitter.com/jffng_bot)
 * Ava [The Wave of Speech](http://www.imavahuang.com/?p=772)
 * Seth [Converself](https://github.com/polyrhythmatic/converself)
+*David [Converself 2](http://www.davidcihelna.com/converself/)
 
 ##Project 2 (DUE 4/1)
 
