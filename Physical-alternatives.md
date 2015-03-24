@@ -9,6 +9,7 @@
   * [No Fun](http://0100101110101101.org/no-fun/), Eva and Franco Mattes
   * [Delayed](http://ablersite.org/2012/10/17/matthias-gommels-delayed/), Matthias Gommels
   * [How are We Going to Talk After This?](http://www.chris-reilly.org/art/how-are-we-going-to-talk-after-this/), Chris Reilly
+  * [Good Morning Mr Orwell](http://asiasociety.org/blog/asia/good-morning-mr-orwell-look-back-nam-june-paik-video-greeted-1984) - [video](https://www.youtube.com/watch?v=JJLEpe9-Y4U), [Laurie Anderson exerpt](https://www.youtube.com/watch?v=TNo_Rn0kM48)
     
 ## Alternatives
 
@@ -25,6 +26,10 @@
 * Physical correspondence, [mail art](http://en.wikipedia.org/wiki/Mail_art)
   * [MoMA Mail Art exhibit](http://www.moma.org/interactives/exhibitions/2014/analognetwork/) 
   * [On Kawara](http://en.wikipedia.org/wiki/On_Kawara)
+  * [Ray Johnson](http://www.rayjohnsonestate.com/art/mail-art-and-ephemera/)
+  * [Eternal Network](https://www.youtube.com/watch?v=9BgOfsG7J0Q), Robert Filliou
+  * [The Mail Art Exhibition: Personal Worlds to Cultural Strategies](http://autonomousuniversity.org/sites/default/files/mail%20art%20excerpt.pdf), John Held, Jr.
+  * [David Horvitz](http://www.davidhorvitz.com/)
 
 
 
