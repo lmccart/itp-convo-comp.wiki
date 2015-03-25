@@ -6,3 +6,7 @@ Craig Pickard,
 881 Washington Avenue,
 Apartment 1C,
 Brooklyn, NY 11225
+
+Ross Goodwin
+1381 Myrtle Ave, Apt 2B
+Brooklyn, NY 11237
