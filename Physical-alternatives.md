@@ -51,7 +51,4 @@
 4. See [full documentation](https://lob.com/docs/node), [github](https://github.com/lob/lob-node).
 
 
-### [trypaper.com](http://trypaper.com)
-1. [Sign up](https://www.trypaper.com/Signup) for an account.
-2. [Add a return address](https://www.trypaper.com/Printroom/ReturnAddresses#addReturnAddress).
-3. Add a credit card to unlock API key: https://www.trypaper.com/Printroom/Invoices#addPaymentMethod (see [pricing](https://www.trypaper.com/Pricing)).
+* Another option? [trypaper.com](http://trypaper.com)
