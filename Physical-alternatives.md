@@ -1,7 +1,13 @@
 ## Physical x virtual
 
-* Google Hangout apps
-* Skype, Twilio, webRTC
+* [Google Hangouts API](https://developers.google.com/+/hangouts/getting-started)
+* WebRTC
+  * [peer.js](http://peerjs.com) - WebRTC wrapper that provides a configurable, peer-to-peer connection API
+  * [Examples](https://github.com/lmccart/itp-convo-comp/tree/master/WebRTC)
+* [Twilio](http://twilio.com)
+  * [Examples](https://github.com/lmccart/itp-convo-comp/tree/master/Twilio)
+  * [node-twilio documentation](http://twilio.github.io/twilio-node/)
+  * [TwiML response format documentation](https://www.twilio.com/docs/api/twiml)
 * Survey
   * [The Radio as an Apparatus of Communication](http://alltheartever.tumblr.com/post/108065923059/der-lindberghflug-the-lindbergh-flight-by), Bertolt Brecht 1929
   * [A Hole in Space](http://alltheartever.tumblr.com/post/103284895404/a-hole-in-space-kit-galloway-and-sherrie), Kit Galloway and Sherrie Rabinowitz 1980 - [more](http://www.medienkunstnetz.de/works/hole-in-space/)
