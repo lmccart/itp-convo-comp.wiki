@@ -39,10 +39,11 @@
   * [Transiconmorphosis](http://emiliovavarella.com/transiconmorphosis/), Fito Segrera and Emilio Vavarella
   * [Emoji Show](http://www.emojishow.com/), Eyebeam
 * Physical correspondence, [mail art](http://en.wikipedia.org/wiki/Mail_art)
-  * [MoMA Mail Art exhibit](http://www.moma.org/interactives/exhibitions/2014/analognetwork/) 
-  * [On Kawara](http://en.wikipedia.org/wiki/On_Kawara)
   * [Ray Johnson](http://www.rayjohnsonestate.com/art/mail-art-and-ephemera/)
+  * New York Correspondance School
+  * [On Kawara](http://en.wikipedia.org/wiki/On_Kawara)
   * [Eternal Network](https://www.youtube.com/watch?v=9BgOfsG7J0Q), Robert Filliou
+  * [MoMA Mail Art exhibit](http://www.moma.org/interactives/exhibitions/2014/analognetwork/) 
   * [The Mail Art Exhibition: Personal Worlds to Cultural Strategies](http://autonomousuniversity.org/sites/default/files/mail%20art%20excerpt.pdf), John Held, Jr.
   * [David Horvitz](http://www.davidhorvitz.com/)
 
