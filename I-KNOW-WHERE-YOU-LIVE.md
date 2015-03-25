@@ -27,3 +27,7 @@ New York, NY 10003
 Ava Huang
 34-13 33rd street, Apt1
 Astoria, NY 11106
+
+Yu Ji
+101 West 23rd Street, Apt.3B
+New York, NY 10011
