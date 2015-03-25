@@ -16,6 +16,7 @@
   * [Delayed](http://ablersite.org/2012/10/17/matthias-gommels-delayed/), Matthias Gommels
   * [Machine to Be Another](http://www.themachinetobeanother.org/), BeAnotherLab
   * [How are We Going to Talk After This?](http://www.chris-reilly.org/art/how-are-we-going-to-talk-after-this/), Chris Reilly
+  * [Seedbed](http://uploads4.wikiart.org/images/vito-acconci/seedbed-1972.jpg), Vito Acconci
   * [QR Codes for Digital Nomads](http://www.flong.com/projects/qr-codes-for-digital-nomads/), Golan Levin
   * [Infoviz Graffiti Stencil](http://fffff.at/infoviz-graffiti-stencil/), Golan Levin
   * [CRAF](http://www.interactivearchitecture.org/lab-projects/craf)
