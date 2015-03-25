@@ -50,5 +50,4 @@
 3. Send a postcard [via interface](https://dashboard.lob.com/#/postcards/create) or [using the API](https://github.com/lmccart/itp-convo-comp/tree/master/Mail_API).
 4. See [full documentation](https://lob.com/docs/node), [github](https://github.com/lob/lob-node).
 
-
-* Another option? [trypaper.com](http://trypaper.com)
+Another option? [trypaper.com](http://trypaper.com)
