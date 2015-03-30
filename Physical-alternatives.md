@@ -22,6 +22,7 @@
   * [CRAF](http://www.interactivearchitecture.org/lab-projects/craf)
   * [Telepresence Robots](https://www.youtube.com/watch?v=mZ22wi-nyfg)
   * [Tickle app](http://www.usetickle.com/)
+  * [Ruby app](http://istrategylabs.com/2014/10/meet-dorothy-click-your-heels-to-summon-an-uber-call-your-phone-or-text-your-friends/)
     
 ## Alternatives
 
