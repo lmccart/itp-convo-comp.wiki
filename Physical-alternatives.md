@@ -21,6 +21,7 @@
   * [Infoviz Graffiti Stencil](http://fffff.at/infoviz-graffiti-stencil/), Golan Levin
   * [CRAF](http://www.interactivearchitecture.org/lab-projects/craf)
   * [Telepresence Robots](https://www.youtube.com/watch?v=mZ22wi-nyfg)
+  * [Tickle app](http://www.usetickle.com/)
     
 ## Alternatives
 
