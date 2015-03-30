@@ -9,3 +9,21 @@
   * [Graffiti Research Lab](http://www.graffitiresearchlab.com/blog/) 
   * [Vote Auction](http://www.vote-auction.net), Ubermorgen
   * [Can You Hear Me](https://canyouhearme.de/web/_network)
+
+
+
+
+start with this one, it's written by an anti GG guy. i'm not sure if he's an indie dev but he runs in the same twitter circles as brianna wu, srhbutts, and katherine cross (essentially all victims of but still widely outspoken about gamergate): 
+https://medium.com/@a_man_in_black/gamergate-and-the-new-misogyny-284bea6a8bb3
+
+http://www.salon.com/2014/09/08/i_want_a_straight_white_male_gaming_convention_how_a_culture_war_exploded_in_the_video_gaming_world/
+
+note: there's been a really huge fight within wikipedia authors over gamergate. pro gamergaters have overtaken various wiki pages and editted and re-editted them. i'm including the gamergate page b/c its feels somewhat truthful but b/c its important to note. 
+http://en.wikipedia.org/wiki/Gamergate_controversy
+
+http://thinkprogress.org/culture/2015/03/06/3629086/wikipedia-gamergate-war/
+(note i'm quoted in the article above) 
+
+maybe make these optional? they are videos on anita sarkeesian speaking about her harassment. 
+https://www.youtube.com/watch?v=ah8mhDW6Shs
+https://www.youtube.com/watch?v=fhgEuY64ECw
