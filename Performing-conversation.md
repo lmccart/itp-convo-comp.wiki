@@ -19,6 +19,7 @@
   * [Playground](http://therealannhirsch.com/playground.html), Ann Hirsch
   * [Learning to Love You More](http://www.learningtoloveyoumore.com/), Miranda July & Harold Fletcher
   * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/), Michael Mandiberg
+  * [Refresh](http://www.kristinlucas.com/refresh.html), Kristin Lucas
   * [Somebody App](http://somebodyapp.com/), Miranda July
   * [Acting Stranger](http://www.actingstranger.com/), Andrew Schneider
   * [Rejection Line](http://rejectionline.com/), Jonah and Chelsea Peretti 2001
@@ -28,3 +29,9 @@
   * [Thousands of Exhausted Things](https://vimeo.com/88271704), Elevator Repair Service & The Office for Creative Research
   * [Shuffle](http://o-c-r.org/portfolio/shuffle/), Elevator Repair Service & The Office for Creative Research
   * Man Bartlett, 24 hour tweet series: [Port Authority](http://hyperallergic.com/25350/artist-port-authority-24-hours/)
+  * [Sound Affects Performance](https://vimeo.com/33884207), Jack Kalish
+  * [edited by hyojin from you and everyone else](http://cargocollective.com/hyojinyoo/edited-by-hyojin-from-you-and-everyone-else), Hyojin Yoo
+  * [Dressing Room](https://vimeo.com/118386945), Minkyung Choi
+  * [Hello](https://vimeo.com/112781571), Minkyung Choi
+  * [Matthew Mazzota](http://matthewmazzotta.com/section/87278.html)
+  * [Measures of Discontent](http://www.mkontopoulos.com/portfolio/measure-of-discontent-1/), Michael Kontopoulos
