@@ -40,6 +40,7 @@
   * [The Conservatism of Emoji](http://thenewinquiry.com/essays/the-conservatism-of-emoji/), Kate Crawford and Luke Stark
   * [Transiconmorphosis](http://emiliovavarella.com/transiconmorphosis/), Fito Segrera and Emilio Vavarella
   * [Emoji Show](http://www.emojishow.com/), Eyebeam
+  * [Xu Bing](http://asiasociety.org/blog/asia/always-pioneer-artist-xu-bing-now-takes-novel-beyond-written-word) - [website](http://www.xubing.com/)
 * Physical correspondence, [mail art](http://en.wikipedia.org/wiki/Mail_art)
   * [Ray Johnson](http://www.rayjohnsonestate.com/art/mail-art-and-ephemera/)
   * New York Correspondance School
