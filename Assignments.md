@@ -62,7 +62,7 @@ Create something that responds to the themes of this unit (physical augmentation
 
 ##Project 3 (DUE ?)
 
-Choose a topic you would like to have a conversation about. Create an experience for a group of people that engages them with this topic. It should involve computation in some way. It is recommended you work in pairs. Some questions to get you started:
+Choose a topic you would like to have a conversation about. Create an experience for a group of people that engages them with this topic. It should involve computation in some way. It is recommended you work in groups of 2 or 3. Some questions to get you started:
 
 * What do you want to talk about? How might you communicate that, or provoke others to think about it?
 * How might you use technology to reveal something we don't normally see?
