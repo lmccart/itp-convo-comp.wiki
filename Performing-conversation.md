@@ -1,5 +1,10 @@
 
-* Erving Goffman, Harold Garfinkel
+* [Harold Garfinkel](http://en.wikipedia.org/wiki/Harold_Garfinkel) 
+  * [Breaching experiments](http://en.wikipedia.org/wiki/Breaching_experiment)
+  * [Stanley Milgram bus experiments](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1)
+* [Erving Goffman](http://en.wikipedia.org/wiki/Erving_Goffman) - sociologist studied face-to-face interaction, related to performance
+  * [The Presentation of Self in Everyday Life](http://ecx.images-amazon.com/images/I/51wDkBDP%2BwL.jpg)
+  * [Interaction Ritual](http://www.riverwashbooks.com/shop_image/product/SOC0846.jpg)
 * Scripts, cues, prompts, improv
 * Reading
   * [Radical Street Performance](http://www.amazon.com/Radical-Street-Performance-International-Anthology/dp/0415152313)
