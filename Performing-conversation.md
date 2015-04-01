@@ -28,15 +28,18 @@
   * [Somebody App](http://somebodyapp.com/), Miranda July
   * [Acting Stranger](http://www.actingstranger.com/), Andrew Schneider
   * [Rejection Line](http://rejectionline.com/), Jonah and Chelsea Peretti 2001
-  * [I am selling social interaction.](http://iamsellingsocialinteraction.com/), Anastasis Germanidis
-  * http://www.stefanieposavec.co.uk/data/#/facebook-art-residency-relationship-dance-steps/
-  * [Inbox Full](https://www.youtube.com/watch?v=XdfIXkwvU1Y), Molly Soda
-  * [Thousands of Exhausted Things](https://vimeo.com/88271704), Elevator Repair Service & The Office for Creative Research
-  * [Shuffle](http://o-c-r.org/portfolio/shuffle/), Elevator Repair Service & The Office for Creative Research
+  * Creating spaces for conversation
+    * [I am selling social interaction.](http://iamsellingsocialinteraction.com/), Anastasis Germanidis
+    * [Matthew Mazzota](http://matthewmazzotta.com/section/87278.html)
+    * [I will talk with anyone about anything](http://visitsteve.com/made/talkwithanyone/), Steve Lambert
+    * [Dressing Room](https://vimeo.com/118386945), Minkyung Choi
+  * Performing conversations
+    * [Relationship Dance Steps](http://www.stefanieposavec.co.uk/data/#/facebook-art-residency-relationship-dance-steps/), Stefanie Posavec
+    * [Inbox Full](https://www.youtube.com/watch?v=XdfIXkwvU1Y), Molly Soda
+    * [Thousands of Exhausted Things](https://vimeo.com/88271704), Elevator Repair Service & The Office for Creative Research
+    * [Shuffle](http://o-c-r.org/portfolio/shuffle/), Elevator Repair Service & The Office for Creative Research
+    * [Sound Affects Performance](https://vimeo.com/33884207), Jack Kalish
   * Man Bartlett, 24 hour tweet series: [Port Authority](http://hyperallergic.com/25350/artist-port-authority-24-hours/)
-  * [Sound Affects Performance](https://vimeo.com/33884207), Jack Kalish
   * [edited by hyojin from you and everyone else](http://cargocollective.com/hyojinyoo/edited-by-hyojin-from-you-and-everyone-else), Hyojin Yoo
-  * [Dressing Room](https://vimeo.com/118386945), Minkyung Choi
   * [Hello](https://vimeo.com/112781571), Minkyung Choi
-  * [Matthew Mazzota](http://matthewmazzotta.com/section/87278.html)
   * [Measures of Discontent](http://www.mkontopoulos.com/portfolio/measure-of-discontent-1/), Michael Kontopoulos
