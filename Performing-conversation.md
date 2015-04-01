@@ -17,16 +17,9 @@
   * Allan Kaprow, [Happenings](http://en.wikipedia.org/wiki/Allan_Kaprow)
   * [Improv Everywhere](http://improveverywhere.com/)
   * Adrian Piper, [Calling Card](http://wendyjanegrossman.com/wp-content/uploads/2013/01/adrain-piper-calling-card.jpg), [I am not here to pick anyone up](http://www.dalatdesigns.com/blog/wp-content/uploads/2013/07/flowerstreet1.jpg)
-  * [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001), Andrea Fraser
-  * [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM), Andrea Fraser
-  * Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
-  * [Basement Affair](http://therealannhirsch.com/basement_affair.html), Ann Hirsch
-  * [Playground](http://therealannhirsch.com/playground.html), Ann Hirsch
-  * [Learning to Love You More](http://www.learningtoloveyoumore.com/), Miranda July & Harold Fletcher
-  * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/), Michael Mandiberg
-  * [Refresh](http://www.kristinlucas.com/refresh.html), Kristin Lucas
-  * [Somebody App](http://somebodyapp.com/), Miranda July
-  * [Acting Stranger](http://www.actingstranger.com/), Andrew Schneider
+  * Stranger hookups
+    * [Somebody App](http://somebodyapp.com/), Miranda July
+    * [Acting Stranger](http://www.actingstranger.com/), Andrew Schneider
   * [Rejection Line](http://rejectionline.com/), Jonah and Chelsea Peretti 2001
   * Creating spaces for conversation
     * [I am selling social interaction.](http://iamsellingsocialinteraction.com/), Anastasis Germanidis
@@ -39,7 +32,17 @@
     * [Thousands of Exhausted Things](https://vimeo.com/88271704), Elevator Repair Service & The Office for Creative Research
     * [Shuffle](http://o-c-r.org/portfolio/shuffle/), Elevator Repair Service & The Office for Creative Research
     * [Sound Affects Performance](https://vimeo.com/33884207), Jack Kalish
-  * Man Bartlett, 24 hour tweet series: [Port Authority](http://hyperallergic.com/25350/artist-port-authority-24-hours/)
-  * [edited by hyojin from you and everyone else](http://cargocollective.com/hyojinyoo/edited-by-hyojin-from-you-and-everyone-else), Hyojin Yoo
-  * [Hello](https://vimeo.com/112781571), Minkyung Choi
-  * [Measures of Discontent](http://www.mkontopoulos.com/portfolio/measure-of-discontent-1/), Michael Kontopoulos
+    * Man Bartlett, 24 hour tweet series: [Port Authority](http://hyperallergic.com/25350/artist-port-authority-24-hours/)
+  * Performing identity
+    * Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
+    * [Basement Affair](http://therealannhirsch.com/basement_affair.html), Ann Hirsch
+    * [Playground](http://therealannhirsch.com/playground.html), Ann Hirsch
+    * [Learning to Love You More](http://www.learningtoloveyoumore.com/), Miranda July & Harold Fletcher
+    * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/), Michael Mandiberg
+    * [Refresh](http://www.kristinlucas.com/refresh.html), Kristin Lucas
+  * Language, expectations
+    * [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001), Andrea Fraser
+    * [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM), Andrea Fraser
+    * [edited by hyojin from you and everyone else](http://cargocollective.com/hyojinyoo/edited-by-hyojin-from-you-and-everyone-else), Hyojin Yoo
+    * [Hello](https://vimeo.com/112781571), Minkyung Choi
+    * [Measures of Discontent](http://www.mkontopoulos.com/portfolio/measure-of-discontent-1/), Michael Kontopoulos
