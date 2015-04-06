@@ -72,6 +72,13 @@ Choose a topic you would like to have a conversation about. Create an experience
 * What can you do with a group in conversation that you can't do with just a few individuals?
 * Can you extend something you've already been working on in some way? Could you perform with one of the things you've made?
 
+####Schedule
+
+* 4/8 - Group chosen, topic of conversation decided. Some ideas about what form your project might take. If you anticipate it being technically complex, you should have the idea nailed down at this point.
+* 4/15 - Specific project details decided, begin execution.
+* 4/22 - Project complete, ready for dry run in class.
+* Date TBD - Final event, perform project.
+
 ####Project 3 documentation
 
 * Name - [link](http://)
