@@ -57,7 +57,7 @@ Create something that responds to the themes of this unit (physical augmentation
 
 ####Project 2 documentation
 
-* Name - [link](http://)
+* Ava - [BRF Chatroom](http://www.imavahuang.com/?p=956)
 
 
 ##Project 3 (DUE ?)
