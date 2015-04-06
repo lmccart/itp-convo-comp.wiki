@@ -74,10 +74,10 @@ Choose a topic you would like to have a conversation about. Create an experience
 
 ####Schedule
 
-* 4/8 - Group chosen, topic of conversation decided. Some ideas about what form your project might take. If you anticipate it being technically complex, you should have the idea nailed down at this point.
-* 4/15 - Specific project details decided, begin execution.
-* 4/22 - Project complete, ready for dry run in class.
-* Date TBD - Final event, perform project.
+* __4/8__ - Group chosen, topic of conversation decided. Some ideas about what form your project might take. If you anticipate it being technically complex, you should have the idea nailed down at this point.
+* __4/15__ - Specific project details decided, begin execution.
+* __4/22__ - Project complete, ready for dry run in class.
+* __Date TBD__ - Final event, perform project.
 
 ####Project 3 documentation
 
