@@ -58,6 +58,7 @@ Create something that responds to the themes of this unit (physical augmentation
 ####Project 2 documentation
 
 * Ava - [BRF Chatroom](http://www.imavahuang.com/?p=956)
+* David - [YouTube celebrity experiment](http://www.davidcihelna.com/conversing-with-youtube-stars/)
 
 
 ##Project 3 (DUE ?)
