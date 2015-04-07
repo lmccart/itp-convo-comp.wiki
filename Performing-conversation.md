@@ -1,6 +1,6 @@
 ## Tools
 
-###$ Chrome extensions
+### Chrome extensions
 * [Getting Started](http://developer.chrome.com/extensions/getstarted.html)
 * [Chrome extension overview](http://developer.chrome.com/extensions/overview.html)
 * [Debugging tutorial](http://developer.chrome.com/extensions/tut_debugging.html)
@@ -11,7 +11,7 @@
 * [Gmail API library](https://github.com/KartikTalwar/gmail.js)
 * [Publishing your extension](https://developers.google.com/chrome/web-store/docs/publish)
 
-## Survey
+## History / Theory
 * [Harold Garfinkel](http://en.wikipedia.org/wiki/Harold_Garfinkel) 
   * [Breaching experiments](http://en.wikipedia.org/wiki/Breaching_experiment)
   * [Stanley Milgram bus experiments](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1)
@@ -19,12 +19,14 @@
   * [The Presentation of Self in Everyday Life](http://ecx.images-amazon.com/images/I/51wDkBDP%2BwL.jpg)
   * [Interaction Ritual](http://www.riverwashbooks.com/shop_image/product/SOC0846.jpg)
 * Scripts, cues, prompts, improv
-* Reading
+
+## Reading
   * [Radical Street Performance](http://www.amazon.com/Radical-Street-Performance-International-Anthology/dp/0415152313)
   * [Claire Bishop, Participation](http://www.amazon.com/Participation-Documents-Contemporary-Claire- Bishop/dp/0262524643)
   * http://www.npr.org/programs/invisibilia/378577902/how-to-become-batman?showDate=2015-01-23
   * http://hyperallergic.com/94735/how-writing-is-like-performance/
-* Projects
+
+##Survey
   * Augusto Boal, [Invisible Theater](http://www.booki.cc/the-digital-legacies-of-the-avant-garde/invisible-theater/), Theater of the Oppressed
   * [Las madres de la plaza de mayo](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/01/RSP_witness_waller.pdf)
   * Allan Kaprow, [Happenings](http://en.wikipedia.org/wiki/Allan_Kaprow)
