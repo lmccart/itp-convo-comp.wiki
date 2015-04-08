@@ -11,7 +11,7 @@
   * [Can You Hear Me](https://canyouhearme.de/web/_network)
 
 
-## From Caroline Sinders (prep for next week)
+### From Caroline Sinders (prep for next week)
 
 start with this one, it's written by an anti GG guy. i'm not sure if he's an indie dev but he runs in the same twitter circles as brianna wu, srhbutts, and katherine cross (essentially all victims of but still widely outspoken about gamergate): 
 https://medium.com/@a_man_in_black/gamergate-and-the-new-misogyny-284bea6a8bb3
