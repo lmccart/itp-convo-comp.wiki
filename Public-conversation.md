@@ -24,6 +24,6 @@ http://en.wikipedia.org/wiki/Gamergate_controversy
 http://thinkprogress.org/culture/2015/03/06/3629086/wikipedia-gamergate-war/
 (note i'm quoted in the article above) 
 
-maybe make these optional? they are videos on anita sarkeesian speaking about her harassment. 
+OPTIONAL they are videos on anita sarkeesian speaking about her harassment. 
 https://www.youtube.com/watch?v=ah8mhDW6Shs
 https://www.youtube.com/watch?v=fhgEuY64ECw
