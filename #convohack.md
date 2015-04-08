@@ -8,7 +8,6 @@
   * sva/pratt
   * noam chomsky
   * babycastles wordhack list
-  * fatlab
   * internet
 * invite people (next week)
   * facebook event (seth)
