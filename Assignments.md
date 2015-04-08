@@ -31,7 +31,7 @@
 
 1. Review the readings and videos about Gamergate in preparation for Caroline Sinders presentation next week:
 https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline-sinders-prep-for-next-week
-2. Find one interesting aspect of online conversation to present to the class next week (~5 mins). This could be an online community/website, a particular event or conversation in the media, an app, a project or intervention, or anything else. Plan to spend ~5 minutes introducing the thing, giving a brief overview of what it is, how it works, and why you find it interesting or important.
+2. Find one interesting aspect of online or public conversation to present to the class next week (~5 mins). This could be an online community/website, a particular event or conversation in the media, an app, an essay, a project or intervention, or anything else. Plan to spend ~5 minutes introducing the thing, giving a brief overview of what it is, how it works, and why you find it interesting or important.
 
 #### Reference links
 
