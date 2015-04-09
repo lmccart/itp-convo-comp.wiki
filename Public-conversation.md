@@ -3,6 +3,7 @@
   * [This American Life: If You Don't Have Anything Nice to Say, SAY IT IN ALL CAPS](http://www.thisamericanlife.org/radio-archives/episode/545/if-you-dont-have-anything-nice-to-say-say-it-in-all-caps) and [Feminist Frequency: One Week of Harassment on Twitter](http://femfreq.tumblr.com/post/109319269825/one-week-of-harassment-on-twitter)
   * [How Salon tamed the trolls and saved its online comments](http://digiday.com/publishers/salon-tamed-trolls-saved-online-comments/)
   * [Popular Yik Yak App Confers Anonymity and Delivers Abuse](http://www.nytimes.com/2015/03/09/technology/popular-yik-yak-app-confers-anonymity-and-delivers-abuse.html?smprod=nytcore-ipad&smid=nytcore-ipad-share&_r=0)
+  * [A rape in cyberspace](http://www.juliandibbell.com/articles/a-rape-in-cyberspace/)
 * Anonymity
 * Public text displays
 * Survey
