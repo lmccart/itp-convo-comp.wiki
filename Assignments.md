@@ -71,7 +71,7 @@ Create something that responds to the themes of this unit (physical augmentation
 * David - [YouTube celebrity experiment](http://www.davidcihelna.com/conversing-with-youtube-stars/)
 
 
-##Project 3 (DUE ?)
+##Project 3 (DUE 5/3)
 
 Choose a topic you would like to have a conversation about. Create an experience for a group of people that engages them with this topic. It should involve computation in some way. It is recommended you work in groups of 2 or 3. Some questions to get you started:
 
@@ -88,7 +88,7 @@ Choose a topic you would like to have a conversation about. Create an experience
 * __4/8__ - Group chosen, topic of conversation decided. Some ideas about what form your project might take. If you anticipate it being technically complex, you should have the idea nailed down at this point.
 * __4/15__ - Specific project details decided, begin execution.
 * __4/22__ - Project complete, ready for dry run in class.
-* __Date TBD__ - Final event, perform project.
+* __5/3__ - Final event, perform project.
 
 ####Project 3 documentation
 
