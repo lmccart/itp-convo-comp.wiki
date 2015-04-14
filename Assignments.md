@@ -37,6 +37,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 #### Reference links
 
 * Cici - [Miao Jiaxin](http://www.miaojiaxin.com/pageviewer.html)
+* Craig - [Trevor Noah replacing John Stewart](http://variety.com/2015/tv/news/trevor-noah-twitter-daily-show-host-1201463573/)
 
 ##Project 1 (DUE 2/18)
 
