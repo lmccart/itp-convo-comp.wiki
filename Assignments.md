@@ -35,7 +35,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 
 #### Reference links
 
-* Name - [http://url](link)
+* Cici - [http://www.miaojiaxin.com/pageviewer.html](MiaoJiaXin)
 
 ##Project 1 (DUE 2/18)
 
