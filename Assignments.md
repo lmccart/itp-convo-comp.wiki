@@ -30,7 +30,8 @@
 ##Assignment 2 (DUE 4/15)
 
 1. Review the readings and videos about Gamergate in preparation for Caroline Sinders presentation next week:
-https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline-sinders-prep-for-next-week
+https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline-sinders-prep
+
 2. Find one interesting aspect of online or public conversation to present to the class next week (~3-5 mins). This could be an online community/website, a particular event or conversation in the media, an app, an essay, a project or intervention, or anything else. Plan to spend ~3-5 minutes introducing the thing, giving a brief overview of what it is, how it works, and why you find it interesting or important.
 
 #### Reference links
@@ -93,4 +94,3 @@ Choose a topic you would like to have a conversation about. Create an experience
 ####Project 3 documentation
 
 * Name - [link](http://)
-
