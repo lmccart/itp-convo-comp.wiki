@@ -53,8 +53,3 @@
     * [Handkerchief Code](http://en.wikipedia.org/wiki/Handkerchief_code), [Handkerchief code key](http://www.readingrailmen.net/hanky%20colors.jpg)
     * [Hobo codes](http://nowiknow.com/wp-content/uploads/1_hobo-code.jpg) and [Hobo QR codes](http://fffff.at/qr-stenciler-and-qr-hobo-codes/)
     * [Situationist](http://www.designboom.com/technology/benrik-situationist-iphone-app/) and [Inneract](http://inneract.us/)
-  * Extensions for online conversation
-    * [Artzilla](http://artzilla.org/)
-    * [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
-    * [Ben Grosser, Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/)
-    * [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
