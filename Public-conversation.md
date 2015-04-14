@@ -1,3 +1,6 @@
+
+## Discussion
+
 * Online social dynamics
   * [Online abuser dynamics](https://soundcloud.com/eyebeamnyc/new-topics-in-social-computing-online-abuser-dynamics) with Erin Kissane, Sydette Harry and Melissa Gira Grant, moderated by Joanne McNeil
   * [This American Life: If You Don't Have Anything Nice to Say, SAY IT IN ALL CAPS](http://www.thisamericanlife.org/radio-archives/episode/545/if-you-dont-have-anything-nice-to-say-say-it-in-all-caps) and [Feminist Frequency: One Week of Harassment on Twitter](http://femfreq.tumblr.com/post/109319269825/one-week-of-harassment-on-twitter)
@@ -6,13 +9,8 @@
   * [A rape in cyberspace](http://www.juliandibbell.com/articles/a-rape-in-cyberspace/)
 * Anonymity
 * Public text displays
-* Survey
-  * [Graffiti Research Lab](http://www.graffitiresearchlab.com/blog/) 
-  * [Vote Auction](http://www.vote-auction.net), Ubermorgen
-  * [Can You Hear Me](https://canyouhearme.de/web/_network)
 
-
-### From Caroline Sinders (prep for next week)
+### From Caroline Sinders (prep)
 
 start with this one, it's written by an anti GG guy. i'm not sure if he's an indie dev but he runs in the same twitter circles as brianna wu, srhbutts, and katherine cross (essentially all victims of but still widely outspoken about gamergate): 
 https://medium.com/@a_man_in_black/gamergate-and-the-new-misogyny-284bea6a8bb3
@@ -28,6 +26,17 @@ http://thinkprogress.org/culture/2015/03/06/3629086/wikipedia-gamergate-war/
 OPTIONAL they are videos on anita sarkeesian speaking about her harassment. 
 https://www.youtube.com/watch?v=ah8mhDW6Shs
 https://www.youtube.com/watch?v=fhgEuY64ECw
+
+## Survey
+
+* [Graffiti Research Lab](http://www.graffitiresearchlab.com/blog/) 
+* [Vote Auction](http://www.vote-auction.net), Ubermorgen
+* [Can You Hear Me](https://canyouhearme.de/web/_network)
+* Extensions for online conversation
+  * [Artzilla](http://artzilla.org/)
+  * [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
+  * [Ben Grosser, Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/)
+  * [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
 
 ## Tools
 
