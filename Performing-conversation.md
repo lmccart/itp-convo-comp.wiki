@@ -1,17 +1,3 @@
-## Tools
-
-### Chrome extensions
-* [Getting Started](http://developer.chrome.com/extensions/getstarted.html)
-* [Chrome extension overview](http://developer.chrome.com/extensions/overview.html)
-* [Debugging tutorial](http://developer.chrome.com/extensions/tut_debugging.html)
-* [More extension samples](http://developer.chrome.com/extensions/samples.html)
-* [Chrome APIs to interact with browser](http://developer.chrome.com/extensions/api_index.html)
-* [Other APIs](http://developer.chrome.com/extensions/api_other.html)
-* [Chrome extension developers’ guide](http://developer.chrome.com/extensions/devguide.html)
-* [Gmail API library](https://github.com/KartikTalwar/gmail.js)
-* [Publishing your extension](https://developers.google.com/chrome/web-store/docs/publish)
-* [Chrome Apps & Extensions Developer Tool](https://chrome.google.com/webstore/detail/chrome-apps-extensions-de/ohmmkhmmmpcnpikjeljgnaoabkaalbgc/related?hl=en-US)
-
 ## History / Theory
 * [Harold Garfinkel](http://en.wikipedia.org/wiki/Harold_Garfinkel) 
   * [Breaching experiments](http://en.wikipedia.org/wiki/Breaching_experiment)
