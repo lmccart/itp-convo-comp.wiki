@@ -17,6 +17,8 @@
   * 
 * other logistics?
 * schedule for event day
+
+
 ### projects
 
 * sam - installation (with video), speech to text  (ambient)
@@ -27,3 +29,13 @@
 * manxue, karthik, david, craig - multiple face tracking / recognition (mirror), avoiding smalltalk, how to start meaningful conversations (ambient)
 * melissa, soni - saliva talking
 * ross - fiction / nonfiction
+
+### equipment needs
+
+* sam - table, 2 monitors (check out from ER)
+* karam - ??
+* cici, oryan, ava - table, spotlight, macbook
+* dream team - projector (beginning), kinect or hi-res webcam or 5d
+* soni - 2 projectors
+* ross - projector
+* yu - projector
