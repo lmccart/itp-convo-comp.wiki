@@ -37,6 +37,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 #### Reference links
 
 * Cici - [Miao Jiaxin](http://www.miaojiaxin.com/pageviewer.html)
+       - [Banksy sell his work](http://www.dailymail.co.uk/news/article-2656841/Two-Banksy-originals-purchased-just-60-Central-Park-graffiti-artists-NYC-residency-set-fetch-160-000-auction.html)
 * Craig - [Trevor Noah replacing John Stewart](http://variety.com/2015/tv/news/trevor-noah-twitter-daily-show-host-1201463573/)
 * Ava - [Take a Seat - Make a Friend?](https://www.youtube.com/watch?v=HfHV4-N2LxQ)
 
