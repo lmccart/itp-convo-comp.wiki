@@ -43,6 +43,11 @@ https://www.youtube.com/watch?v=fhgEuY64ECw
   * [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
   * [Ben Grosser, Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/)
   * [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
+  * [Floodwatch](http://floodwatch.o-c-r.org/), Ashkan Soltani, The Office for Creative Research - [You are not your browser history](https://medium.com/backchannel/you-are-not-your-browser-history-cdff623a3b24)
+  * [Internet Illuminator](http://blog.allisonburtch.net/post/86472605463/internet-illuminator), Allison Burtch
+  * [Trackography](https://trackography.org/)
+  * [commodify.us](https://commodify.us/)
+  * [RealCosts](http://therealcosts.com/)
 * Tweeting
   * [24h #BestNonBuy](http://hyperallergic.com/2012/bestnonbuy/), Man Bartlett
 
