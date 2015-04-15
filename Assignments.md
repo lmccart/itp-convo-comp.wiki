@@ -42,6 +42,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 * Ava - [Take a Seat - Make a Friend?](https://www.youtube.com/watch?v=HfHV4-N2LxQ)
 * David - [Neil Young & Lossless](http://xiph.org/~xiphmont/demo/neil-young.html)
 * Karthik - [Net neutrality campaign in India](http://www.forbes.com/sites/saritharai/2015/04/14/a-demand-for-net-neutrality-roils-india-campaign-reaches-crescendo/)
+* Soni - [hitRECord](https://www.youtube.com/channel/UC_0CNlQIytDUJfwxSnUsjSA)
 
 ##Project 1 (DUE 2/18)
 
