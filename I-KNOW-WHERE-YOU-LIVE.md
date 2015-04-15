@@ -35,3 +35,7 @@ New York, NY 10011
 Karam Byun
 488 Fashion Ave, Apt 9D
 New York, NY 10018
+
+Seth Kranzler
+465 Suydam St, Apt 2
+Brooklyn, NY 11237
