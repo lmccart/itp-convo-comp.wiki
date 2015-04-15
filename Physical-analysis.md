@@ -84,5 +84,6 @@
   * [Sharing Faces](http://www.creativeapplications.net/openframeworks/sharing-faces-seeing-yourself-reflected-in-the-image-of-others/), Kyle McDonald
   * [It's You](http://www.gravitytrap.com/artwork/its-you), Karolina Sobecka
   * [In Search of Personalized Time](http://i-s-o-p-t.com/), Taeyoon Choi and E. Roon Kang
+  * [TypeFace](http://www.rhymeandreasoncreative.com/portfolio/index.php?project=typeface), Mary Huang
 
 ** Thanks Kyle McDonald and Dan Shiffman!
