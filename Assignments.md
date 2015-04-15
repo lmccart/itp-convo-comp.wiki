@@ -42,7 +42,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 * Ava - [Take a Seat - Make a Friend?](https://www.youtube.com/watch?v=HfHV4-N2LxQ)
 * David - [Neil Young & Lossless](http://xiph.org/~xiphmont/demo/neil-young.html)
 * Karthik - [Net neutrality campaign in India](http://www.forbes.com/sites/saritharai/2015/04/14/a-demand-for-net-neutrality-roils-india-campaign-reaches-crescendo/)
-* Soni - [hitRECord](https://www.youtube.com/channel/UC_0CNlQIytDUJfwxSnUsjSA)
+* Soni - [hitRECord](https://www.youtube.com/channel/UC_0CNlQIytDUJfwxSnUsjSA) / [Grindr](https://www.youtube.com/watch?v=SAlqZTB08j8&index=38&list=PLQGaJ6g-l5v7bxchfusZ9MurQIERst_oM)
 * Oryan - [Normal preference] (http://articles.chicagotribune.com/2011-06-03/opinion/ct-perspec-0605-metra-20110603_1_commuters-quiet-cars-metra-reports)
 * Karam - [DoubleFineAdventure](https://www.youtube.com/playlist?list=PLIhLvue17Sd7F6pU2ByRRb0igiI-WKk3D)
 * Manxue - [Street Compliment](https://www.youtube.com/watch?v=-OBgdoAmuwI)
