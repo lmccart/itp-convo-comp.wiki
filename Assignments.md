@@ -45,6 +45,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 * Soni - [hitRECord](https://www.youtube.com/channel/UC_0CNlQIytDUJfwxSnUsjSA)
 * Oryan - [Normal preference] (http://articles.chicagotribune.com/2011-06-03/opinion/ct-perspec-0605-metra-20110603_1_commuters-quiet-cars-metra-reports)
 * Karam - [DoubleFineAdventure](https://www.youtube.com/playlist?list=PLIhLvue17Sd7F6pU2ByRRb0igiI-WKk3D)
+* Manxue - [Street Compliment](https://www.youtube.com/watch?v=-OBgdoAmuwI)
 
 ##Project 1 (DUE 2/18)
 
