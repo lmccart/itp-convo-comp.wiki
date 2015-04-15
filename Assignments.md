@@ -38,7 +38,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 
 * Cici - [Miao Jiaxin](http://www.miaojiaxin.com/pageviewer.html)
 * Craig - [Trevor Noah replacing John Stewart](http://variety.com/2015/tv/news/trevor-noah-twitter-daily-show-host-1201463573/)
-* Ava - [pina bausch - kontakthof1](https://www.youtube.com/watch?v=4e3U0flBwJ0),[pina bausch - kontakthof2](https://www.youtube.com/watch?v=pn5cknjzjBg)
+* Ava - [Take a Seat - Make a Friend?](https://www.youtube.com/watch?v=HfHV4-N2LxQ)
 
 ##Project 1 (DUE 2/18)
 
