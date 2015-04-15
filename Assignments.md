@@ -41,6 +41,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 * Craig - [Trevor Noah replacing John Stewart](http://variety.com/2015/tv/news/trevor-noah-twitter-daily-show-host-1201463573/)
 * Ava - [Take a Seat - Make a Friend?](https://www.youtube.com/watch?v=HfHV4-N2LxQ)
 * David - [Neil Young & Lossless](http://xiph.org/~xiphmont/demo/neil-young.html)
+* Karthik - [Net neutrality campaign in India](http://www.forbes.com/sites/saritharai/2015/04/14/a-demand-for-net-neutrality-roils-india-campaign-reaches-crescendo/)
 
 ##Project 1 (DUE 2/18)
 
