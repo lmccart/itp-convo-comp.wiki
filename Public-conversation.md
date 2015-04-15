@@ -29,14 +29,24 @@ https://www.youtube.com/watch?v=fhgEuY64ECw
 
 ## Survey
 
-* [Graffiti Research Lab](http://www.graffitiresearchlab.com/blog/) 
 * [Vote Auction](http://www.vote-auction.net), Ubermorgen
 * [Can You Hear Me](https://canyouhearme.de/web/_network)
+* [Katsu](http://fffff.at/introducing-katsu/)
+* Text in public
+  * [Subtitled Public](http://www.lozano-hemmer.com/subtitled_public.php), Rafael Lozano-Hemmer
+  * [Graffiti Research Lab](http://www.graffitiresearchlab.com/blog/) 
+  * [And That's The Way It Is](http://o-c-r.org/portfolio/and-thats-the-way-it-is/), The Office for Creative Research
+  * [Listening Post](http://o-c-r.org/portfolio/listening-post/), The Office for Creative Research
+  * [Jenny Holzer](http://projects.jennyholzer.com/)
 * Extensions for online conversation
   * [Artzilla](http://artzilla.org/)
   * [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
   * [Ben Grosser, Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/)
   * [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
+* Tweeting
+  * [24h #BestNonBuy](http://hyperallergic.com/2012/bestnonbuy/), Man Bartlett
+
+
 
 ## Tools
 
