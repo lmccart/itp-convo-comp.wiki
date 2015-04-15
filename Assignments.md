@@ -55,6 +55,7 @@ Create something that responds to the themes of this unit (language analysis, au
 * Ava [The Wave of Speech](http://www.imavahuang.com/?p=772)
 * Seth [Converself](https://github.com/polyrhythmatic/converself)
 *David [Converself 2](http://www.davidcihelna.com/converself/)
+* Manxue [Who's the happiest guy in the world?](http://www.manxuew.com/blog/572)
 
 ##Project 2 (DUE 4/1)
 
