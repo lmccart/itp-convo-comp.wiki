@@ -16,17 +16,14 @@
 * decide format
   * 
 * other logistics?
-* poster? (karam)
 * schedule for event day
-* get venue info to share (lauren)
-
 ### projects
 
-* sam (no group, no idea) - something political
-* seth, jeff - computer augmented conversation around articles, conversation partners
-* karam (no group) - addressing issues we don't normally discussing, sending mail
-* cici, oryan, ava - performance, each person blocks one sense, two-sided projection of augmented faces of people from event (distraction/noise)
-* yu - app
+* sam - installation (with video), speech to text  (ambient)
+* seth, jeff - demo
+* karam - participatory art group exercise, addressing issues we don't normally discuss, sending mail
+* cici, oryan, ava - social clinic (with sexy doctors), diagnose social problems
+* yu - app  (ambient)
 * manxue, karthik, david, craig - multiple face tracking / recognition (mirror), avoiding smalltalk, how to start meaningful conversations (ambient)
 * melissa, soni - saliva talking
 * ross - fiction / nonfiction
