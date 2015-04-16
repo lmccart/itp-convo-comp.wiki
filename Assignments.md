@@ -46,7 +46,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 * Oryan - [Normal preference] (http://articles.chicagotribune.com/2011-06-03/opinion/ct-perspec-0605-metra-20110603_1_commuters-quiet-cars-metra-reports)
 * Karam - [DoubleFineAdventure](https://www.youtube.com/playlist?list=PLIhLvue17Sd7F6pU2ByRRb0igiI-WKk3D)
 * Manxue - [Street Compliment](https://www.youtube.com/watch?v=-OBgdoAmuwI)
-* Ross Goodwin - [4chan's /pol/ discussion board (WARNING: EXTREMELY OFFENSIVE)](http://4chan.org/pol)
+* Ross - [4chan's /pol/ discussion board (WARNING: EXTREMELY OFFENSIVE)](http://4chan.org/pol)
 
 ##Project 1 (DUE 2/18)
 
