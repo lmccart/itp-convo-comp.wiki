@@ -83,6 +83,7 @@ Create something that responds to the themes of this unit (physical augmentation
 * Ava - [BRF Chatroom](http://www.imavahuang.com/?p=956)
 * David - [YouTube celebrity experiment](http://www.davidcihelna.com/conversing-with-youtube-stars/)
 * Ross - [word.camera](http://www.thehypertext.com/2015/04/11/word-camera/)
+* Seth - [exchange] (http://www.skranzler.com/blog/2015/4/5/exchange)
 
 
 ##Project 3 (DUE 5/3)
