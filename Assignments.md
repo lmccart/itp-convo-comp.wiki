@@ -47,7 +47,7 @@ https://github.com/lmccart/itp-convo-comp/wiki/Public-conversation#from-caroline
 * Karam - [DoubleFineAdventure](https://www.youtube.com/playlist?list=PLIhLvue17Sd7F6pU2ByRRb0igiI-WKk3D)
 * Manxue - [Street Compliment](https://www.youtube.com/watch?v=-OBgdoAmuwI)
 * Ross - [4chan's /pol/ discussion board (WARNING: EXTREMELY OFFENSIVE)](http://4chan.org/pol)
-* Seth - [an argument between a pro gamergater and a bot] (https://archive.today/vrE5j) more context here (http://www.newsweek.com/one-womans-new-tool-stop-gamergate-harassment-twitter-288008)
+* Seth - [an argument between a pro gamergater and a bot] (https://archive.today/vrE5j) more context [here] (http://www.newsweek.com/one-womans-new-tool-stop-gamergate-harassment-twitter-288008)
 
 ##Project 1 (DUE 2/18)
 
