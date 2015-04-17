@@ -33,7 +33,7 @@
 ### equipment needs
 
 * sam - table, 2 monitors (check out from ER)
-* seth and jeff - projector, macbook(will provide own), list of numbers
+* seth and jeff - projector, sound system, macbook(will provide own), list of numbers
 * karam - ??
 * cici, oryan, ava - table, spotlight, macbook
 * dream team - projector (beginning), kinect or hi-res webcam or 5d
