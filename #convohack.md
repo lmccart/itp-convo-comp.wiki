@@ -1,3 +1,32 @@
+###lineup
+
+MC Seth
+
+8-8:30 PEOPLE ARRIVE
+* Cici, Oryan, Ava - Symptom Checker Booth + Individual Consults
+* Dream Team - Mirror
+* Sam - An Argument (?)
+* Ross - word.camera booth
+
+
+8:30 SHOW
+* Lauren intro
+* Melissa + Soni - Spit Shield
+* Cici, Oryan, Ava - Public Consult
+* Karam - text to postcard
+* Seth + Jeff - Big Brother
+* Ross - word.camera
+* Yu - Scratch-off/hug
+
+END/EXIT
+* Installations up again
+
+### Last questions
+
+* Setup time?
+* Curtains / backboard
+
+
 ###details
 
 * make a name for this event 
