@@ -15,7 +15,6 @@ MC Seth
 * Cici, Oryan, Ava - Public Consult
 * Karam - text to postcard
 * Seth + Jeff - Big Brother
-* Ross - word.camera
 * Yu - Scratch-off/hug
 
 END/EXIT
