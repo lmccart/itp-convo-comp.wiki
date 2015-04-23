@@ -41,6 +41,7 @@ https://www.youtube.com/watch?v=fhgEuY64ECw
   * [Listening Post](http://o-c-r.org/portfolio/listening-post/), The Office for Creative Research
   * [Jenny Holzer](http://projects.jennyholzer.com/)
   * [Artvertiser](https://vimeo.com/9291451), Julian Oliver
+  * [Matthew Mazzotta](http://matthewmazzotta.com/home.html)
 * Extensions for online conversation
   * [Artzilla](http://artzilla.org/)
   * [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
