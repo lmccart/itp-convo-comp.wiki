@@ -7,6 +7,9 @@
 * [Popular Yik Yak App Confers Anonymity and Delivers Abuse](http://www.nytimes.com/2015/03/09/technology/popular-yik-yak-app-confers-anonymity-and-delivers-abuse.html?smprod=nytcore-ipad&smid=nytcore-ipad-share&_r=0)
 * [A rape in cyberspace](http://www.juliandibbell.com/articles/a-rape-in-cyberspace/)
 * [The Primary Way to Report Harassment Online Is Broken](http://www.theatlantic.com/technology/archive/2014/08/the-way-we-report-harassment-on-the-social-web-is-broken/378730/)
+* [Why Facebook and Google's Concept of Real Names is Revolutionary](http://www.theatlantic.com/technology/archive/2011/08/why-facebook-and-googles-concept-of-real-names-is-revolutionary/243171/), The Atlantic
+* [“Real Names” Policies Are an Abuse of Power](http://www.zephoria.org/thoughts/archives/2011/08/04/real-names.html), danah boyd
+* [The Facebook Bully](https://medium.com/message/the-facebook-bully-d7a16f6ede38), Joanne McNeil
 
 ### From Caroline Sinders (prep)
 
