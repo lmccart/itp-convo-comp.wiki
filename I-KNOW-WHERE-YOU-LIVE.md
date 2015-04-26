@@ -12,8 +12,7 @@ Ross Goodwin
 Brooklyn, NY 11237
 
 Chang Liu,
-388 Classon Ave 
-Apt 3R
+388 Classon Ave，Apt 3R
 Brooklyn, NY 11238
 
 Oryan Inbar
