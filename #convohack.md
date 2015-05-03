@@ -12,6 +12,7 @@ MC Seth
 8:30 SHOW
 * Lauren intro
 * Melissa + Soni - Spit Shield
+* Sam
 * Cici, Oryan, Ava - Public Consult
 * Karam - text to postcard
 * Seth + Jeff - Big Brother
