@@ -108,4 +108,4 @@ Choose a topic you would like to have a conversation about. Create an experience
 
 ####Project 3 documentation
 
-* Name - [link](http://)
+* Cici&Oryan&Ava - [Social Clinic](http://www.imavahuang.com/?p=1001)
