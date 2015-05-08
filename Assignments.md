@@ -84,6 +84,7 @@ Create something that responds to the themes of this unit (physical augmentation
 * David - [YouTube celebrity experiment](http://www.davidcihelna.com/conversing-with-youtube-stars/)
 * Ross - [word.camera](http://www.thehypertext.com/2015/04/11/word-camera/)
 * Seth - [exchange] (http://www.skranzler.com/blog/2015/4/5/exchange)
+* Cici&Oryan [Scent of Conversation](http://www.liuchangitp.com/697/)
 
 
 ##Project 3 (DUE 5/3)
