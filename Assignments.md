@@ -86,6 +86,7 @@ Create something that responds to the themes of this unit (physical augmentation
 * Seth - [exchange] (http://www.skranzler.com/blog/2015/4/5/exchange)
 * Cici&Oryan [Scent of Conversation](http://www.liuchangitp.com/697/)
 * Melissa&Soni [SpitShield](https://docs.google.com/presentation/d/1IJ8aIespzBt5EVFsdm6K9De-ZUI7DyqOoxLFzJz8gV4/edit?usp=sharing)  
+* Craig - [RipCord Anti-Dating App] (http://www.craigwentdigital.com/2015/05/conversation-and-computation-project-2/)
 
 
 ##Project 3 (DUE 5/3)
@@ -111,3 +112,4 @@ Choose a topic you would like to have a conversation about. Create an experience
 
 * Cici&Oryan&Ava - [Social Clinic](http://www.imavahuang.com/?p=1001)
 * Manxue, Craig, Karthik, David [this.mirror](http://www.davidcihelna.com/convohack-this-mirror/)
+* Craig [this.mirror](http://www.craigwentdigital.com/2015/05/conversation-and-computation-final-project/)
