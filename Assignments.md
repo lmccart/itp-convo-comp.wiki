@@ -85,6 +85,7 @@ Create something that responds to the themes of this unit (physical augmentation
 * Ross - [word.camera](http://www.thehypertext.com/2015/04/11/word-camera/)
 * Seth - [exchange] (http://www.skranzler.com/blog/2015/4/5/exchange)
 * Cici&Oryan [Scent of Conversation](http://www.liuchangitp.com/697/)
+* Melissa&Soni [SpitShield](https://docs.google.com/presentation/d/1IJ8aIespzBt5EVFsdm6K9De-ZUI7DyqOoxLFzJz8gV4/edit?usp=sharing)  
 
 
 ##Project 3 (DUE 5/3)
