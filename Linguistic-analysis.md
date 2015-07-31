@@ -9,6 +9,7 @@
   * [RiTa](http://rednoise.org/rita/) - natural language and generative literature toolkit
   * [Chrome speech to text API](http://shapeshed.com/html5-speech-recognition-api/) - [demo](http://www.google.com/intl/en/chrome/demos/speech.html)  
   * [Everything-but-the-Chat](https://github.com/lmccart/everything-but-the-chat) combines LIWC + WebRTC + websockets + facetracking
+  * [Watson Tone Analyzer](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/tone-analyzer.html)
 
 ## References
   * [JS Text Analysis tutorial](http://shiffman.net/teaching/a2z/analysis/), Dan Shiffman - text concordance, TF-IDF, Bayesian filtering
