@@ -7,6 +7,7 @@
 ## Survey
   * Devices / objects  
     * [Krzysztof Wodiczko](http://www.pbs.org/art21/artists/krzysztof-wodiczko/)
+    * [Virtual Intelligence Mask](http://www.medienkunstnetz.de/works/virtual-intelligence-mask/), Vito Acconci
     * [Crowbot Jenny](http://sputniko.com/2011/08/crowbot-jenny-2011/), Sputniko!
     * [Blendie](http://web.media.mit.edu/~monster/blendie/), Kelly Dobson
     * [ScreamBody](http://web.media.mit.edu/~monster/screambody/), Kelly Dobson
